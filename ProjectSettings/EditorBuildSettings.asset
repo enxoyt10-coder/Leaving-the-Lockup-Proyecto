@@ -17,5 +17,17 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/PrisonCell.unity
     guid: a5851bcfa3645744ea6f251646441b9e
+  - enabled: 1
+    path: Assets/Scenes/PasilloDia.unity
+    guid: c8709961898166141a8697c551c48aee
+  - enabled: 1
+    path: Assets/Scenes/PasilloNoche.unity
+    guid: 41226113da1d75b41ab0de5c7fc9c98d
+  - enabled: 1
+    path: Assets/Scenes/EntradaDia.unity
+    guid: 3c16a348b9c405442b5b92ebeba1d9df
+  - enabled: 1
+    path: Assets/Scenes/EntradaNoche.unity
+    guid: 833d473d654cef44ba1dc1660eb029ac
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

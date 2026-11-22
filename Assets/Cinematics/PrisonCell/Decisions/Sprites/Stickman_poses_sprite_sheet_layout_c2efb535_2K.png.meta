@@ -1,0 +1,285 @@
+fileFormatVersion: 2
+guid: c3180b4e2f3d5b84e982c4c30a104c00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8824539221338936482
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_0
+  - first:
+      213: -9161320010238610204
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_1
+  - first:
+      213: 7561016954675512934
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_2
+  - first:
+      213: -5227111296306316829
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_3
+  - first:
+      213: 5875263717790661416
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_4
+  - first:
+      213: -5836413392002821786
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_5
+  - first:
+      213: 1316038102621970026
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_6
+  - first:
+      213: -5860585077111747835
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_7
+  - first:
+      213: 1348968228381712320
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_8
+  - first:
+      213: 4300280329521068971
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_9
+  - first:
+      213: 34656994464015666
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_10
+  - first:
+      213: 3753644412843680319
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_11
+  - first:
+      213: 9081200042395656028
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_12
+  - first:
+      213: -5206744554333854818
+    second: Stickman_poses_sprite_sheet_layout_c2efb535_2K_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stickman_poses_sprite_sheet_layout_c2efb535_2K_8
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 89
+        width: 455
+        height: 1356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfdaf1e47f78b210800000000000000
+      internalID: 1348968228381712320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stickman_poses_sprite_sheet_layout_c2efb535_2K_9
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 89
+        width: 496
+        height: 1356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babf3b30d2aadab30800000000000000
+      internalID: 4300280329521068971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stickman_poses_sprite_sheet_layout_c2efb535_2K_10
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 89
+        width: 469
+        height: 1356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235a2045a502b7000800000000000000
+      internalID: 34656994464015666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stickman_poses_sprite_sheet_layout_c2efb535_2K_11
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 89
+        width: 556
+        height: 1356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f326da0b4bf971430800000000000000
+      internalID: 3753644412843680319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stickman_poses_sprite_sheet_layout_c2efb535_2K_13
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 89
+        width: 446
+        height: 1356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e932bb21a6dedb7b0800000000000000
+      internalID: -5206744554333854818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 428cfc23611013d42b9fd9410f895cdc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_0: 8824539221338936482
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_1: -9161320010238610204
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_10: 34656994464015666
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_11: 3753644412843680319
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_12: 9081200042395656028
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_13: -5206744554333854818
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_2: 7561016954675512934
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_3: -5227111296306316829
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_4: 5875263717790661416
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_5: -5836413392002821786
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_6: 1316038102621970026
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_7: -5860585077111747835
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_8: 1348968228381712320
+      Stickman_poses_sprite_sheet_layout_c2efb535_2K_9: 4300280329521068971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
