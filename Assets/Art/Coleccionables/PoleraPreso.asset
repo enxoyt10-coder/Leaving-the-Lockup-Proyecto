@@ -19,5 +19,15 @@ MonoBehaviour:
   categoria: torso
   imagenInventario: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
   spriteEquipado: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
+  cortesDeTorso:
+  - {fileID: 21300000, guid: 485218ceb64dc4b4c89cc53763ab2123, type: 3}
+  - {fileID: 21300000, guid: 5e5f1d712c85c0a4783f118ab3aa61ed, type: 3}
+  - {fileID: 21300000, guid: b09335abed6ee18408f0de1d4221269b, type: 3}
+  - {fileID: 21300000, guid: 11dfc1b5a4c357a44924f9918fa87c91, type: 3}
+  - {fileID: 21300000, guid: 3a6c04209ab075a46b0cb70bf4dfd172, type: 3}
+  - {fileID: 21300000, guid: 57c0f41d2dbb98c499fa427fad41c11f, type: 3}
+  - {fileID: 21300000, guid: 851de3c556ff070448671110a1cd9294, type: 3}
+  - {fileID: 21300000, guid: 473d2f152d89cf0448e82bd8f2a104f2, type: 3}
+  - {fileID: 21300000, guid: 86c691b54cf16604fa9518a419c64015, type: 3}
   anchoRelativo: 1
   ajusteRelativo: {x: 0, y: 0}

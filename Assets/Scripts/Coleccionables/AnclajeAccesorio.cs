@@ -17,6 +17,7 @@ namespace LeavingTheLockup.Coleccionables
             public float altura;
             public float giro;
             public bool mirarIzquierda;
+            [Range(0, 8)] public int corteDeTorso;
         }
 
         [SerializeField] private AccesorioCosmetico accesorio;
@@ -26,6 +27,8 @@ namespace LeavingTheLockup.Coleccionables
         [SerializeField] private Pose[] poses;
         [SerializeField] private Transform hombros;
         [SerializeField] private Transform pelvis;
+        [SerializeField] private Transform guanteCercano;
+        [SerializeField] private Transform guanteLejano;
         private AccesorioCosmetico equipado;
 
         private void OnEnable()
@@ -98,12 +101,39 @@ namespace LeavingTheLockup.Coleccionables
             if (eje.sqrMagnitude <= .0001f)
                 return;
 
-            Sprite arte = equipado.SpriteEquipado;
+            Sprite arte = equipado.CorteDeTorso(CorteArticulado(espacio, cuello, eje.normalized));
             destino.localPosition = Vector3.Lerp(cadera, cuello, .49f) + Vector3.back * .012f;
             destino.localRotation = Quaternion.FromToRotation(Vector3.up, eje);
             destino.localScale = new Vector3(eje.magnitude * .79f * equipado.AnchoRelativo / arte.bounds.size.x,
                 eje.magnitude * .94f / arte.bounds.size.y, 1);
             ConfigurarRender(arte, false);
+        }
+
+        private int CorteArticulado(Transform espacio, Vector3 cuello, Vector3 arriba)
+        {
+            var derecha = new Vector3(arriba.y, -arriba.x, 0);
+            int izquierda = 0;
+            int derecho = 0;
+            MedirManga(guanteCercano, espacio, cuello, arriba, derecha, ref izquierda, ref derecho);
+            MedirManga(guanteLejano, espacio, cuello, arriba, derecha, ref izquierda, ref derecho);
+            return izquierda * 3 + derecho;
+        }
+
+        private static void MedirManga(Transform guante, Transform espacio, Vector3 cuello, Vector3 arriba,
+            Vector3 derecha, ref int izquierda, ref int derecho)
+        {
+            if (!guante)
+                return;
+
+            var direccion = (espacio.InverseTransformPoint(guante.position) - cuello).normalized;
+            float lateral = Vector3.Dot(direccion, derecha);
+            float vertical = Vector3.Dot(direccion, arriba);
+            int apertura = vertical > -.43f ? 2 : Mathf.Abs(lateral) > .42f ? 1 : 0;
+
+            if (lateral < 0)
+                izquierda = Mathf.Max(izquierda, apertura);
+            else
+                derecho = Mathf.Max(derecho, apertura);
         }
 
         private static bool Coincide(Pose pose, Sprite sprite)
@@ -115,7 +145,7 @@ namespace LeavingTheLockup.Coleccionables
 
         private void DibujarPose(Pose pose)
         {
-            Sprite arte = equipado.SpriteEquipado;
+            Sprite arte = pose.altura > 0 ? equipado.CorteDeTorso(pose.corteDeTorso) : equipado.SpriteEquipado;
             float signoX = personaje.flipX ? -1 : 1;
             float signoY = personaje.flipY ? -1 : 1;
             var posicion = pose.corona + equipado.AjusteRelativo * pose.anchoCabeza;

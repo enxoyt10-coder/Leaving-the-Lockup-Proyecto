@@ -2444,6 +2444,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 21300000, guid: 7ef353b421cd19c48a0e9945e11b0b12, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -2457,6 +2458,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 21300000, guid: 3b71f5f9368ffe94dad48e029c3e88ea, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -2470,8 +2472,11 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   hombros: {fileID: 0}
   pelvis: {fileID: 0}
+  guanteCercano: {fileID: 0}
+  guanteLejano: {fileID: 0}
 --- !u!212 &631687871
 SpriteRenderer:
   serializedVersion: 3
@@ -2551,6 +2556,8 @@ MonoBehaviour:
   poses: []
   hombros: {fileID: 1577388538}
   pelvis: {fileID: 1882784422}
+  guanteCercano: {fileID: 666148108}
+  guanteLejano: {fileID: 225100450}
 --- !u!1 &642859161
 GameObject:
   m_ObjectHideFlags: 0
@@ -3878,6 +3885,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: -599249769, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3891,6 +3899,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 769917285, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3904,6 +3913,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 1311080309, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3917,6 +3927,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: -461723619, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3930,6 +3941,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 1201085628, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3943,6 +3955,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: -250054280, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3956,6 +3969,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 770716065, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3969,6 +3983,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   - fotograma: {fileID: 939111592, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -3982,8 +3997,11 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 1
+    corteDeTorso: 0
   hombros: {fileID: 0}
   pelvis: {fileID: 0}
+  guanteCercano: {fileID: 0}
+  guanteLejano: {fileID: 0}
 --- !u!114 &816639306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4014,6 +4032,7 @@ MonoBehaviour:
     altura: 0.9774655
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: -599249769, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4027,6 +4046,7 @@ MonoBehaviour:
     altura: 1.0057808
     giro: 1.5911403
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: 769917285, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4040,6 +4060,7 @@ MonoBehaviour:
     altura: 0.87694395
     giro: 9.162347
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: 1311080309, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4053,6 +4074,7 @@ MonoBehaviour:
     altura: 0.64475834
     giro: 17.650124
     mirarIzquierda: 0
+    corteDeTorso: 4
   - fotograma: {fileID: -461723619, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4066,6 +4088,7 @@ MonoBehaviour:
     altura: 0.70651823
     giro: 18.434948
     mirarIzquierda: 0
+    corteDeTorso: 4
   - fotograma: {fileID: 1201085628, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4079,6 +4102,7 @@ MonoBehaviour:
     altura: 0.9601518
     giro: 20.556046
     mirarIzquierda: 0
+    corteDeTorso: 1
   - fotograma: {fileID: -250054280, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4092,6 +4116,7 @@ MonoBehaviour:
     altura: 1.0303377
     giro: 25.866356
     mirarIzquierda: 0
+    corteDeTorso: 4
   - fotograma: {fileID: 770716065, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4105,6 +4130,7 @@ MonoBehaviour:
     altura: 0.92027646
     giro: 12.3390875
     mirarIzquierda: 0
+    corteDeTorso: 4
   - fotograma: {fileID: 939111592, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -4118,8 +4144,11 @@ MonoBehaviour:
     altura: 0.9589179
     giro: 5.042451
     mirarIzquierda: 0
+    corteDeTorso: 0
   hombros: {fileID: 0}
   pelvis: {fileID: 0}
+  guanteCercano: {fileID: 0}
+  guanteLejano: {fileID: 0}
 --- !u!1 &882558396
 GameObject:
   m_ObjectHideFlags: 0
@@ -7259,6 +7288,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: -226316882, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7272,6 +7302,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: 1915365504, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7285,6 +7316,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: -469013566, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7298,6 +7330,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: 835437007, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7311,6 +7344,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: -646690180, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7324,6 +7358,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: 1201925470, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7337,6 +7372,7 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   - fotograma: {fileID: 1022325046, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7350,8 +7386,11 @@ MonoBehaviour:
     altura: 0
     giro: 0
     mirarIzquierda: 0
+    corteDeTorso: 0
   hombros: {fileID: 0}
   pelvis: {fileID: 0}
+  guanteCercano: {fileID: 0}
+  guanteLejano: {fileID: 0}
 --- !u!114 &1788799209
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7382,6 +7421,7 @@ MonoBehaviour:
     altura: 3.2106879
     giro: -12.724356
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: -226316882, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7395,6 +7435,7 @@ MonoBehaviour:
     altura: 3.3961973
     giro: -10.304847
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: 1915365504, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7408,6 +7449,7 @@ MonoBehaviour:
     altura: 3.3323596
     giro: -14.036243
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: -469013566, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7421,6 +7463,7 @@ MonoBehaviour:
     altura: 3.4157634
     giro: -11.976132
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: 835437007, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7434,6 +7477,7 @@ MonoBehaviour:
     altura: 3.1723118
     giro: -9.162347
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: -646690180, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7447,6 +7491,7 @@ MonoBehaviour:
     altura: 3.0795517
     giro: -9.462322
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: 1201925470, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7460,6 +7505,7 @@ MonoBehaviour:
     altura: 3.2106879
     giro: -12.724356
     mirarIzquierda: 0
+    corteDeTorso: 7
   - fotograma: {fileID: 1022325046, guid: b05949892b39ac84399e12396a71a122, type: 3}
     textura: {fileID: 0}
     recorte:
@@ -7473,8 +7519,11 @@ MonoBehaviour:
     altura: 3.3658733
     giro: -15.708638
     mirarIzquierda: 0
+    corteDeTorso: 7
   hombros: {fileID: 0}
   pelvis: {fileID: 0}
+  guanteCercano: {fileID: 0}
+  guanteLejano: {fileID: 0}
 --- !u!1 &1834532774
 GameObject:
   m_ObjectHideFlags: 0

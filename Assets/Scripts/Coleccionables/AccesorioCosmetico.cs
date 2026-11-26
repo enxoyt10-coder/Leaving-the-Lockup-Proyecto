@@ -12,6 +12,7 @@ namespace LeavingTheLockup.Coleccionables
         [SerializeField] private string categoria = "cabeza";
         [SerializeField] private Sprite imagenInventario;
         [SerializeField] private Sprite spriteEquipado;
+        [SerializeField] private Sprite[] cortesDeTorso;
         [SerializeField, Min(.01f)] private float anchoRelativo = 1.1f;
         [SerializeField] private Vector2 ajusteRelativo;
 
@@ -22,6 +23,10 @@ namespace LeavingTheLockup.Coleccionables
         public string Categoria => categoria;
         public Sprite ImagenInventario => imagenInventario ? imagenInventario : spriteEquipado;
         public Sprite SpriteEquipado => spriteEquipado;
+        public Sprite CorteDeTorso(int indice) =>
+            cortesDeTorso != null && (uint)indice < (uint)cortesDeTorso.Length && cortesDeTorso[indice]
+                ? cortesDeTorso[indice]
+                : spriteEquipado;
         public float AnchoRelativo => anchoRelativo;
         public Vector2 AjusteRelativo => ajusteRelativo;
     }
