@@ -18,28 +18,51 @@ namespace LeavingTheLockup.Coleccionables
 
         private Coroutine animacion;
         private bool elevando;
+        private Vector3 posicionColgada;
+        private Color colorColgado;
 
         private void OnEnable()
         {
             zonaRecogida.onClick.AddListener(Recoger);
-            ProgresoColeccionables.Cambio += Actualizar;
+            ProgresoColeccionables.Cambio += AlCambiarProgreso;
             aviso.alpha = 0;
             Actualizar();
         }
 
         private void OnDisable()
         {
-            zonaRecogida.onClick.RemoveListener(Recoger);
-            ProgresoColeccionables.Cambio -= Actualizar;
-            if (animacion != null)
-            {
-                StopCoroutine(animacion);
-                animacion = null;
-                elevando = false;
-            }
+            if (zonaRecogida)
+                zonaRecogida.onClick.RemoveListener(Recoger);
+            ProgresoColeccionables.Cambio -= AlCambiarProgreso;
+            DetenerAviso();
         }
 
         private void LateUpdate() => Actualizar();
+
+        private void AlCambiarProgreso()
+        {
+            if (!ProgresoColeccionables.Desbloqueado(accesorio))
+                DetenerAviso();
+
+            Actualizar();
+        }
+
+        private void DetenerAviso()
+        {
+            if (animacion == null)
+                return;
+
+            StopCoroutine(animacion);
+            animacion = null;
+            elevando = false;
+            if (gorroVisual)
+            {
+                gorroVisual.transform.localPosition = posicionColgada;
+                gorroVisual.color = colorColgado;
+            }
+            if (aviso)
+                aviso.alpha = 0;
+        }
 
         private void Actualizar()
         {
@@ -71,34 +94,30 @@ namespace LeavingTheLockup.Coleccionables
             nombreAviso.text = accesorio.Nombre;
             animacion = StartCoroutine(MostrarAviso());
             if (!ProgresoColeccionables.Desbloquear(accesorio))
-            {
-                StopCoroutine(animacion);
-                animacion = null;
-                elevando = false;
-            }
+                DetenerAviso();
         }
 
         private IEnumerator MostrarAviso()
         {
             elevando = true;
             Transform visual = gorroVisual.transform;
-            Vector3 origen = visual.localPosition;
-            Color tinte = gorroVisual.color;
+            posicionColgada = visual.localPosition;
+            colorColgado = gorroVisual.color;
             float t = 0;
             while (t < .24f)
             {
                 yield return null;
                 t += Time.unscaledDeltaTime;
                 float avance = Mathf.Clamp01(t / .24f);
-                visual.localPosition = origen + Vector3.up * (.20f * avance);
-                gorroVisual.color = new Color(tinte.r, tinte.g, tinte.b, tinte.a * (1 - avance));
+                visual.localPosition = posicionColgada + Vector3.up * (.20f * avance);
+                gorroVisual.color = new Color(colorColgado.r, colorColgado.g, colorColgado.b, colorColgado.a * (1 - avance));
                 aviso.alpha = avance;
             }
 
             elevando = false;
             gorroColgado.SetActive(false);
-            visual.localPosition = origen;
-            gorroVisual.color = tinte;
+            visual.localPosition = posicionColgada;
+            gorroVisual.color = colorColgado;
             yield return new WaitForSecondsRealtime(2.05f);
             float salida = .25f;
             while (salida > 0)

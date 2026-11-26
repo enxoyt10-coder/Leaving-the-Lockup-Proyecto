@@ -69,10 +69,11 @@ public sealed class CinematicaEscudo : MonoBehaviour
 
         torso.SetPosition(0, pelvis.position);
         torso.SetPosition(1, hombros.position);
-        DibujarExtremidad(brazoLejano, hombros.position + Vector3.right * .065f, lejos, .47f, .27f);
-        DibujarExtremidad(brazoCercano, hombros.position, cerca, .48f, .29f);
-        DibujarExtremidad(piernaLejana, pelvis.position + Vector3.right * .07f, pieLejano.position, .54f, -.25f);
-        DibujarExtremidad(piernaCercana, pelvis.position, pieCercano.position, .55f, -.26f);
+        float escala = Mathf.Abs(pelvis.lossyScale.x);
+        DibujarExtremidad(brazoLejano, hombros.position + Vector3.right * (.065f * escala), lejos, .47f * escala, .27f * escala);
+        DibujarExtremidad(brazoCercano, hombros.position, cerca, .48f * escala, .29f * escala);
+        DibujarExtremidad(piernaLejana, pelvis.position + Vector3.right * (.07f * escala), pieLejano.position, .54f * escala, -.25f * escala);
+        DibujarExtremidad(piernaCercana, pelvis.position, pieCercano.position, .55f * escala, -.26f * escala);
         DibujarExtremidad(brazoPolicia, hombroPolicia.position, manoPolicia.position, .69f, -.32f);
     }
 

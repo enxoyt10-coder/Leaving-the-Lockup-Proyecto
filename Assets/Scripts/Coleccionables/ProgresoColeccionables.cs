@@ -41,6 +41,21 @@ namespace LeavingTheLockup.Coleccionables
             return true;
         }
 
+#if UNITY_EDITOR
+        public static void RestablecerParaPruebas(AccesorioCosmetico accesorio)
+        {
+            if (!Valido(accesorio))
+                return;
+
+            PlayerPrefs.DeleteKey(Prefijo + "Hallazgo." + accesorio.Id);
+            var equipamiento = ClaveCategoria(accesorio);
+            if (PlayerPrefs.GetString(equipamiento) == accesorio.Id)
+                PlayerPrefs.DeleteKey(equipamiento);
+
+            Guardar();
+        }
+#endif
+
         private static bool Valido(AccesorioCosmetico accesorio) =>
             accesorio && !string.IsNullOrWhiteSpace(accesorio.Id) && !string.IsNullOrWhiteSpace(accesorio.Categoria);
 

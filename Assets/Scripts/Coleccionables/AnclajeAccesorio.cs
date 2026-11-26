@@ -3,7 +3,6 @@ using UnityEngine;
 
 namespace LeavingTheLockup.Coleccionables
 {
-    [DisallowMultipleComponent]
     [DefaultExecutionOrder(100)]
     public sealed class AnclajeAccesorio : MonoBehaviour
     {
@@ -15,6 +14,7 @@ namespace LeavingTheLockup.Coleccionables
             public Rect recorte;
             public Vector2 corona;
             public float anchoCabeza;
+            public float altura;
             public float giro;
             public bool mirarIzquierda;
         }
@@ -24,6 +24,8 @@ namespace LeavingTheLockup.Coleccionables
         [SerializeField] private SpriteRenderer personaje;
         [SerializeField] private SpriteRenderer accesorioVisible;
         [SerializeField] private Pose[] poses;
+        [SerializeField] private Transform hombros;
+        [SerializeField] private Transform pelvis;
         private AccesorioCosmetico equipado;
 
         private void OnEnable()
@@ -65,7 +67,15 @@ namespace LeavingTheLockup.Coleccionables
 
             accesorioVisible.enabled = false;
             if (!equipado || !personaje || !personaje.enabled || personaje.forceRenderingOff ||
-                !personaje.sprite || !equipado.SpriteEquipado || poses == null)
+                !personaje.sprite || !equipado.SpriteEquipado)
+                return;
+
+            if (hombros && pelvis)
+            {
+                DibujarTorsoArticulado();
+                return;
+            }
+            if (poses == null)
                 return;
 
             foreach (var pose in poses)
@@ -78,6 +88,24 @@ namespace LeavingTheLockup.Coleccionables
             }
         }
 
+        private void DibujarTorsoArticulado()
+        {
+            Transform destino = accesorioVisible.transform;
+            var espacio = destino.parent;
+            Vector3 cuello = espacio.InverseTransformPoint(hombros.position);
+            Vector3 cadera = espacio.InverseTransformPoint(pelvis.position);
+            Vector3 eje = cuello - cadera;
+            if (eje.sqrMagnitude <= .0001f)
+                return;
+
+            Sprite arte = equipado.SpriteEquipado;
+            destino.localPosition = Vector3.Lerp(cadera, cuello, .49f) + Vector3.back * .012f;
+            destino.localRotation = Quaternion.FromToRotation(Vector3.up, eje);
+            destino.localScale = new Vector3(eje.magnitude * .79f * equipado.AnchoRelativo / arte.bounds.size.x,
+                eje.magnitude * .94f / arte.bounds.size.y, 1);
+            ConfigurarRender(arte, false);
+        }
+
         private static bool Coincide(Pose pose, Sprite sprite)
         {
             return pose.fotograma
@@ -87,7 +115,7 @@ namespace LeavingTheLockup.Coleccionables
 
         private void DibujarPose(Pose pose)
         {
-            Sprite gorro = equipado.SpriteEquipado;
+            Sprite arte = equipado.SpriteEquipado;
             float signoX = personaje.flipX ? -1 : 1;
             float signoY = personaje.flipY ? -1 : 1;
             var posicion = pose.corona + equipado.AjusteRelativo * pose.anchoCabeza;
@@ -96,9 +124,16 @@ namespace LeavingTheLockup.Coleccionables
             destino.position = espacio.TransformPoint(new Vector3(posicion.x * signoX, posicion.y * signoY, 0));
             destino.position += Vector3.back * .012f;
             destino.rotation = espacio.rotation * Quaternion.Euler(0, 0, pose.giro * signoX * signoY);
-            destino.localScale = Vector3.one * (pose.anchoCabeza * equipado.AnchoRelativo / gorro.bounds.size.x);
-            accesorioVisible.sprite = gorro;
-            accesorioVisible.flipX = pose.mirarIzquierda ^ personaje.flipX;
+            float ancho = pose.anchoCabeza * equipado.AnchoRelativo / arte.bounds.size.x;
+            float alto = pose.altura > 0 ? pose.altura / arte.bounds.size.y : ancho;
+            destino.localScale = new Vector3(ancho, alto, ancho);
+            ConfigurarRender(arte, pose.mirarIzquierda ^ personaje.flipX);
+        }
+
+        private void ConfigurarRender(Sprite arte, bool girar)
+        {
+            accesorioVisible.sprite = arte;
+            accesorioVisible.flipX = girar;
             accesorioVisible.flipY = personaje.flipY;
             accesorioVisible.sortingLayerID = personaje.sortingLayerID;
             accesorioVisible.sortingOrder = personaje.sortingOrder;

@@ -595,6 +595,98 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 200830985}
   m_CullTransparentMesh: 1
+--- !u!1 &206237646
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 206237647}
+  - component: {fileID: 206237648}
+  m_Layer: 0
+  m_Name: Polera de preso puesta
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &206237647
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 206237646}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1788799205}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &206237648
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 206237646}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 13.12, y: 11.99}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!1 &208368068
 GameObject:
   m_ObjectHideFlags: 0
@@ -1198,6 +1290,98 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &422082893
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 422082895}
+  - component: {fileID: 422082894}
+  m_Layer: 0
+  m_Name: Polera de preso puesta
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!212 &422082894
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 422082893}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 13.12, y: 11.99}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!4 &422082895
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 422082893}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 816639301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &425792244
 GameObject:
   m_ObjectHideFlags: 0
@@ -2206,6 +2390,7 @@ GameObject:
   - component: {fileID: 631687869}
   - component: {fileID: 631687871}
   - component: {fileID: 631687870}
+  - component: {fileID: 631687872}
   m_Layer: 0
   m_Name: Cabeza
   m_TagString: Untagged
@@ -2256,6 +2441,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0, y: 0.325}
     anchoCabeza: 0.98
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 21300000, guid: 7ef353b421cd19c48a0e9945e11b0b12, type: 3}
@@ -2268,6 +2454,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0, y: 0.325}
     anchoCabeza: 0.98
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 21300000, guid: 3b71f5f9368ffe94dad48e029c3e88ea, type: 3}
@@ -2280,8 +2467,11 @@ MonoBehaviour:
       height: 0
     corona: {x: 0, y: 0.325}
     anchoCabeza: 0.98
+    altura: 0
     giro: 0
     mirarIzquierda: 1
+  hombros: {fileID: 0}
+  pelvis: {fileID: 0}
 --- !u!212 &631687871
 SpriteRenderer:
   serializedVersion: 3
@@ -2342,6 +2532,25 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &631687872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 631687868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f7beffcc5d38143906da6827c59b76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeavingTheLockup.Coleccionables.AnclajeAccesorio
+  accesorio: {fileID: 11400000, guid: 1050b648678271648a1b1c9d94e3b0b6, type: 2}
+  accesoriosAlternativos: []
+  personaje: {fileID: 631687871}
+  accesorioVisible: {fileID: 882558398}
+  poses: []
+  hombros: {fileID: 1577388538}
+  pelvis: {fileID: 1882784422}
 --- !u!1 &642859161
 GameObject:
   m_ObjectHideFlags: 0
@@ -2460,7 +2669,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.66, y: 1.66, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1882784422}
@@ -2477,6 +2686,7 @@ Transform:
   - {fileID: 1473230708}
   - {fileID: 351163454}
   - {fileID: 736184381}
+  - {fileID: 882558397}
   m_Father: {fileID: 1375523595}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &666148107
@@ -3516,6 +3726,7 @@ GameObject:
   - component: {fileID: 816639302}
   - component: {fileID: 816639304}
   - component: {fileID: 816639305}
+  - component: {fileID: 816639306}
   m_Layer: 0
   m_Name: animacion_Inicio
   m_TagString: Untagged
@@ -3537,6 +3748,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1548397695}
+  - {fileID: 422082895}
   m_Father: {fileID: 973631164}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &816639302
@@ -3663,6 +3875,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.027413793, y: 1.3922362}
     anchoCabeza: 0.9513793
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: -599249769, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3675,6 +3888,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.013375192, y: 1.3537205}
     anchoCabeza: 1.0434482
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 769917285, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3687,6 +3901,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.012001028, y: 1.2002723}
     anchoCabeza: 1.0434482
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 1311080309, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3699,6 +3914,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.050385997, y: 0.80391544}
     anchoCabeza: 1.0127585
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: -461723619, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3711,6 +3927,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.05569943, y: 1.0161344}
     anchoCabeza: 1.0434482
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 1201085628, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3723,6 +3940,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.2645723, y: 1.3618025}
     anchoCabeza: 1.0496777
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: -250054280, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3735,6 +3953,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.2470746, y: 1.3000568}
     anchoCabeza: 1.0496777
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 770716065, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3747,6 +3966,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.014566134, y: 1.3618025}
     anchoCabeza: 1.0496777
+    altura: 0
     giro: 0
     mirarIzquierda: 1
   - fotograma: {fileID: 939111592, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
@@ -3759,8 +3979,239 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.011726196, y: 1.3618025}
     anchoCabeza: 1.0496777
+    altura: 0
     giro: 0
     mirarIzquierda: 1
+  hombros: {fileID: 0}
+  pelvis: {fileID: 0}
+--- !u!114 &816639306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816639300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f7beffcc5d38143906da6827c59b76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeavingTheLockup.Coleccionables.AnclajeAccesorio
+  accesorio: {fileID: 11400000, guid: 1050b648678271648a1b1c9d94e3b0b6, type: 2}
+  accesoriosAlternativos: []
+  personaje: {fileID: 816639302}
+  accesorioVisible: {fileID: 422082894}
+  poses:
+  - fotograma: {fileID: 7240629512447717933, guid: a18dd7edfcc2c604e9c87c6c6a6944dc, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.09534483, y: 0.04603448}
+    anchoCabeza: 0.83782756
+    altura: 0.9774655
+    giro: 0
+    mirarIzquierda: 0
+  - fotograma: {fileID: -599249769, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.0019696346, y: -0.12275861}
+    anchoCabeza: 0.86209786
+    altura: 1.0057808
+    giro: 1.5911403
+    mirarIzquierda: 0
+  - fotograma: {fileID: 769917285, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.09541276, y: -0.19948274}
+    anchoCabeza: 0.75166625
+    altura: 0.87694395
+    giro: 9.162347
+    mirarIzquierda: 0
+  - fotograma: {fileID: 1311080309, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.11840709, y: -0.42965513}
+    anchoCabeza: 0.55265003
+    altura: 0.64475834
+    giro: 17.650124
+    mirarIzquierda: 0
+  - fotograma: {fileID: -461723619, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.12843849, y: -0.30689654}
+    anchoCabeza: 0.605587
+    altura: 0.70651823
+    giro: 18.434948
+    mirarIzquierda: 0
+  - fotograma: {fileID: 1201085628, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.1059022, y: 0}
+    anchoCabeza: 0.82298726
+    altura: 0.9601518
+    giro: 20.556046
+    mirarIzquierda: 0
+  - fotograma: {fileID: -250054280, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.30863714, y: -0.04630931}
+    anchoCabeza: 0.88314664
+    altura: 1.0303377
+    giro: 25.866356
+    mirarIzquierda: 0
+  - fotograma: {fileID: 770716065, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.2787262, y: -0.030872874}
+    anchoCabeza: 0.7888084
+    altura: 0.92027646
+    giro: 12.3390875
+    mirarIzquierda: 0
+  - fotograma: {fileID: 939111592, guid: 172ad6a7269ac0b4cb0767d5fb13dbd9, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: 0.08890838, y: -0.061745748}
+    anchoCabeza: 0.82192963
+    altura: 0.9589179
+    giro: 5.042451
+    mirarIzquierda: 0
+  hombros: {fileID: 0}
+  pelvis: {fileID: 0}
+--- !u!1 &882558396
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 882558397}
+  - component: {fileID: 882558398}
+  m_Layer: 0
+  m_Name: Polera de preso puesta
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &882558397
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882558396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 645482439}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &882558398
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882558396}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 13.12, y: 11.99}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!1 &891418824
 GameObject:
   m_ObjectHideFlags: 0
@@ -5463,7 +5914,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.46, y: 1.46, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2111698531}
@@ -6671,6 +7122,7 @@ GameObject:
   - component: {fileID: 1788799207}
   - component: {fileID: 1788799206}
   - component: {fileID: 1788799208}
+  - component: {fileID: 1788799209}
   m_Layer: 0
   m_Name: stikman_opcion1
   m_TagString: Untagged
@@ -6692,6 +7144,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 476929891}
+  - {fileID: 206237647}
   m_Father: {fileID: 569269965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1788799206
@@ -6803,6 +7256,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.77713066, y: 4.168601}
     anchoCabeza: 3.3105767
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: -226316882, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6815,6 +7269,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.66761565, y: 4.279216}
     anchoCabeza: 3.3180497
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: 1915365504, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6827,6 +7282,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.83264, y: 4.1585507}
     anchoCabeza: 3.4288116
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: -469013566, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6839,6 +7295,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.50071174, y: 4.491643}
     anchoCabeza: 3.4365516
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: 835437007, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6851,6 +7308,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.055509333, y: 4.4151793}
     anchoCabeza: 3.4288116
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: -646690180, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6863,6 +7321,7 @@ MonoBehaviour:
       height: 0
     corona: {x: -0.611981, y: 4.303777}
     anchoCabeza: 3.4365516
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: 1201925470, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6875,6 +7334,7 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.111018665, y: 4.2037406}
     anchoCabeza: 3.3105767
+    altura: 0
     giro: 0
     mirarIzquierda: 0
   - fotograma: {fileID: 1022325046, guid: b05949892b39ac84399e12396a71a122, type: 3}
@@ -6887,8 +7347,134 @@ MonoBehaviour:
       height: 0
     corona: {x: 0.611981, y: 3.9715445}
     anchoCabeza: 3.4365516
+    altura: 0
     giro: 0
     mirarIzquierda: 0
+  hombros: {fileID: 0}
+  pelvis: {fileID: 0}
+--- !u!114 &1788799209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1788799204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f7beffcc5d38143906da6827c59b76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeavingTheLockup.Coleccionables.AnclajeAccesorio
+  accesorio: {fileID: 11400000, guid: 1050b648678271648a1b1c9d94e3b0b6, type: 2}
+  accesoriosAlternativos: []
+  personaje: {fileID: 1788799206}
+  accesorioVisible: {fileID: 206237648}
+  poses:
+  - fotograma: {fileID: 2116254887, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.27754667, y: -0.26551756}
+    anchoCabeza: 2.7520182
+    altura: 3.2106879
+    giro: -12.724356
+    mirarIzquierda: 0
+  - fotograma: {fileID: -226316882, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.11126927, y: -0.39044487}
+    anchoCabeza: 2.9110262
+    altura: 3.3961973
+    giro: -10.304847
+    mirarIzquierda: 0
+  - fotograma: {fileID: 1915365504, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.111018665, y: -0.54306424}
+    anchoCabeza: 2.8563082
+    altura: 3.3323596
+    giro: -14.036243
+    mirarIzquierda: 0
+  - fotograma: {fileID: -469013566, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.38944244, y: -0.056637064}
+    anchoCabeza: 2.927797
+    altura: 3.4157634
+    giro: -11.976132
+    mirarIzquierda: 0
+  - fotograma: {fileID: 835437007, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.6106027, y: 0.31864613}
+    anchoCabeza: 2.7191243
+    altura: 3.1723118
+    giro: -9.162347
+    mirarIzquierda: 0
+  - fotograma: {fileID: -646690180, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -1.3908659, y: -0.08320135}
+    anchoCabeza: 2.6396158
+    altura: 3.0795517
+    giro: -9.462322
+    mirarIzquierda: 0
+  - fotograma: {fileID: 1201925470, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.72162133, y: -0.2364472}
+    anchoCabeza: 2.7520182
+    altura: 3.2106879
+    giro: -12.724356
+    mirarIzquierda: 0
+  - fotograma: {fileID: 1022325046, guid: b05949892b39ac84399e12396a71a122, type: 3}
+    textura: {fileID: 0}
+    recorte:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    corona: {x: -0.38944244, y: -0.30573988}
+    anchoCabeza: 2.8850343
+    altura: 3.3658733
+    giro: -15.708638
+    mirarIzquierda: 0
+  hombros: {fileID: 0}
+  pelvis: {fileID: 0}
 --- !u!1 &1834532774
 GameObject:
   m_ObjectHideFlags: 0

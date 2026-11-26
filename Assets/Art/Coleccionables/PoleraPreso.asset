@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d87710b5c2345c419d1d73e8fa45911, type: 3}
+  m_Name: PoleraPreso
+  m_EditorClassIdentifier: Assembly-CSharp::LeavingTheLockup.Coleccionables.AccesorioCosmetico
+  id: prison_shirt
+  nombre: Polera de preso
+  descripcion: "La polera naranja del uniforme de la c\xE1rcel."
+  escenaHallazgo: PrisonCell
+  categoria: torso
+  imagenInventario: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
+  spriteEquipado: {fileID: 21300000, guid: 3d7531b0b0f203147a652399bd50dbeb, type: 3}
+  anchoRelativo: 1
+  ajusteRelativo: {x: 0, y: 0}
