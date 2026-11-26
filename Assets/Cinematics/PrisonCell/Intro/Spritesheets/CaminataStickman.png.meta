@@ -1,0 +1,905 @@
+fileFormatVersion: 2
+guid: b6343ce10db30364c85a28a886e412fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1878595808546759591
+    second: CaminataStickman_0
+  - first:
+      213: 4391580807743744076
+    second: CaminataStickman_1
+  - first:
+      213: 2225752484871521333
+    second: CaminataStickman_2
+  - first:
+      213: 8437812046827176366
+    second: CaminataStickman_3
+  - first:
+      213: -9100221545060289710
+    second: CaminataStickman_4
+  - first:
+      213: 6489421224565921014
+    second: CaminataStickman_5
+  - first:
+      213: 7184270400176846083
+    second: CaminataStickman_6
+  - first:
+      213: -3997372618861620409
+    second: CaminataStickman_7
+  - first:
+      213: 6363851174997186053
+    second: CaminataStickman_8
+  - first:
+      213: -8448727130847497460
+    second: CaminataStickman_9
+  - first:
+      213: 3877508732985275247
+    second: CaminataStickman_10
+  - first:
+      213: -625826650326635412
+    second: CaminataStickman_11
+  - first:
+      213: 3977411979675594606
+    second: CaminataStickman_12
+  - first:
+      213: -5278702162080848368
+    second: CaminataStickman_13
+  - first:
+      213: 4067031187524138427
+    second: CaminataStickman_14
+  - first:
+      213: -3524408661047816368
+    second: CaminataStickman_15
+  - first:
+      213: 6116191394590713308
+    second: CaminataStickman_16
+  - first:
+      213: -3963568420959613567
+    second: CaminataStickman_17
+  - first:
+      213: 4355970221989594257
+    second: CaminataStickman_18
+  - first:
+      213: 3537613448501930344
+    second: CaminataStickman_19
+  - first:
+      213: 3452152642755296240
+    second: CaminataStickman_20
+  - first:
+      213: -7897588629543763123
+    second: CaminataStickman_21
+  - first:
+      213: -5418177956041294429
+    second: CaminataStickman_22
+  - first:
+      213: -3998436377884574578
+    second: CaminataStickman_23
+  - first:
+      213: 593567170030272868
+    second: CaminataStickman_24
+  - first:
+      213: -7347299980734792307
+    second: CaminataStickman_25
+  - first:
+      213: -6089410461487117652
+    second: CaminataStickman_26
+  - first:
+      213: 4888470516670820044
+    second: CaminataStickman_27
+  - first:
+      213: 2763587291751977354
+    second: CaminataStickman_28
+  - first:
+      213: 3234503511684443119
+    second: CaminataStickman_29
+  - first:
+      213: 6069767029513317183
+    second: CaminataStickman_30
+  - first:
+      213: 2953493755782736623
+    second: CaminataStickman_31
+  - first:
+      213: -4289425033093951234
+    second: CaminataStickman_32
+  - first:
+      213: -1343875698315279614
+    second: CaminataStickman_33
+  - first:
+      213: 8524119695314371623
+    second: CaminataStickman_34
+  - first:
+      213: -3788001143436358474
+    second: CaminataStickman_35
+  - first:
+      213: 3545581756840152480
+    second: CaminataStickman_36
+  - first:
+      213: -8475751318236508922
+    second: CaminataStickman_37
+  - first:
+      213: -2095089259714867703
+    second: CaminataStickman_38
+  - first:
+      213: -4061872035063197773
+    second: CaminataStickman_39
+  - first:
+      213: 902709495773805494
+    second: CaminataStickman_40
+  - first:
+      213: 7492474707543303712
+    second: CaminataStickman_41
+  - first:
+      213: 8105931995328516287
+    second: CaminataStickman_42
+  - first:
+      213: 939193577432989538
+    second: CaminataStickman_43
+  - first:
+      213: 6927482485596097127
+    second: CaminataStickman_44
+  - first:
+      213: -2117659629259421554
+    second: CaminataStickman_45
+  - first:
+      213: 649521363076937263
+    second: CaminataStickman_46
+  - first:
+      213: 9191209012621308541
+    second: CaminataStickman_47
+  - first:
+      213: -1412939887009116384
+    second: CaminataStickman_48
+  - first:
+      213: -3451469933339613944
+    second: CaminataStickman_49
+  - first:
+      213: -677278865047472527
+    second: CaminataStickman_50
+  - first:
+      213: 564886216193199692
+    second: CaminataStickman_51
+  - first:
+      213: 5325532140603335899
+    second: CaminataStickman_52
+  - first:
+      213: -554944400712773604
+    second: CaminataStickman_53
+  - first:
+      213: -6921740156362458239
+    second: CaminataStickman_54
+  - first:
+      213: -6009934938496403692
+    second: CaminataStickman_55
+  - first:
+      213: -9093562468481374728
+    second: CaminataStickman_56
+  - first:
+      213: 748695801038338824
+    second: CaminataStickman_57
+  - first:
+      213: 2190146613914133868
+    second: CaminataStickman_58
+  - first:
+      213: -5937910313806361400
+    second: CaminataStickman_59
+  - first:
+      213: -7871544802281522804
+    second: CaminataStickman_60
+  - first:
+      213: 5015038156344411583
+    second: CaminataStickman_61
+  - first:
+      213: -4703360938431338403
+    second: CaminataStickman_62
+  - first:
+      213: 3662280309115987577
+    second: CaminataStickman_63
+  - first:
+      213: 8430996920943124473
+    second: CaminataStickman_64
+  - first:
+      213: 5098394147384210288
+    second: CaminataStickman_65
+  - first:
+      213: -5933029764717159611
+    second: CaminataStickman_66
+  - first:
+      213: 1088166171335819664
+    second: CaminataStickman_67
+  - first:
+      213: 2340454134859884040
+    second: CaminataStickman_68
+  - first:
+      213: -6138774102189867890
+    second: CaminataStickman_69
+  - first:
+      213: -7408977353781374187
+    second: CaminataStickman_70
+  - first:
+      213: -1398352644701692385
+    second: CaminataStickman_71
+  - first:
+      213: 6872975465867963893
+    second: CaminataStickman_72
+  - first:
+      213: -7898583971406553288
+    second: CaminataStickman_73
+  - first:
+      213: -6377368212806952932
+    second: CaminataStickman_74
+  - first:
+      213: 6133958466073126945
+    second: CaminataStickman_75
+  - first:
+      213: 2299678759287547369
+    second: CaminataStickman_76
+  - first:
+      213: -7454883384074413097
+    second: CaminataStickman_77
+  - first:
+      213: 3731313073295427064
+    second: CaminataStickman_78
+  - first:
+      213: 5854217112373368096
+    second: CaminataStickman_79
+  - first:
+      213: 100090614185297195
+    second: CaminataStickman_80
+  - first:
+      213: -2675361207455071028
+    second: CaminataStickman_81
+  - first:
+      213: -3213100972141190913
+    second: CaminataStickman_82
+  - first:
+      213: -6079512423479045576
+    second: CaminataStickman_83
+  - first:
+      213: -1881665693049047679
+    second: CaminataStickman_84
+  - first:
+      213: 5940063100925986037
+    second: CaminataStickman_85
+  - first:
+      213: 1533707313062056654
+    second: CaminataStickman_86
+  - first:
+      213: 2151995824016345690
+    second: CaminataStickman_87
+  - first:
+      213: -4020715322103416241
+    second: CaminataStickman_88
+  - first:
+      213: 5760187402810563453
+    second: CaminataStickman_89
+  - first:
+      213: -5038769392749922325
+    second: CaminataStickman_90
+  - first:
+      213: -3701293316734614298
+    second: CaminataStickman_91
+  - first:
+      213: 5332818223054076106
+    second: CaminataStickman_92
+  - first:
+      213: -7212624222951888030
+    second: CaminataStickman_93
+  - first:
+      213: 3239452565567024857
+    second: CaminataStickman_94
+  - first:
+      213: -2205310161556188131
+    second: CaminataStickman_95
+  - first:
+      213: 4355543894680307527
+    second: CaminataStickman_96
+  - first:
+      213: 4215498336568053988
+    second: CaminataStickman_97
+  - first:
+      213: -8335578330224865979
+    second: CaminataStickman_98
+  - first:
+      213: -8934850687463230924
+    second: CaminataStickman_99
+  - first:
+      213: -4415874343405539397
+    second: CaminataStickman_100
+  - first:
+      213: 1084725198857781114
+    second: CaminataStickman_101
+  - first:
+      213: -1423011846708267409
+    second: CaminataStickman_102
+  - first:
+      213: -2855840774819220882
+    second: CaminataStickman_103
+  - first:
+      213: 7433848361261354031
+    second: CaminataStickman_104
+  - first:
+      213: 6586520338785139377
+    second: CaminataStickman_105
+  - first:
+      213: 2804770215927333623
+    second: CaminataStickman_106
+  - first:
+      213: 4049799403599023627
+    second: CaminataStickman_107
+  - first:
+      213: -1190271426299046255
+    second: CaminataStickman_108
+  - first:
+      213: 1044133525231313227
+    second: CaminataStickman_109
+  - first:
+      213: 302858725181242735
+    second: CaminataStickman_110
+  - first:
+      213: 1391785807162425076
+    second: CaminataStickman_111
+  - first:
+      213: -6289620627978991246
+    second: CaminataStickman_112
+  - first:
+      213: -2968538181723101915
+    second: CaminataStickman_113
+  - first:
+      213: 4876150671851545246
+    second: CaminataStickman_114
+  - first:
+      213: -6493549163596107317
+    second: CaminataStickman_115
+  - first:
+      213: 4113677706930885913
+    second: CaminataStickman_116
+  - first:
+      213: -217854748740661744
+    second: CaminataStickman_117
+  - first:
+      213: 4575892975528859605
+    second: CaminataStickman_118
+  - first:
+      213: -7768999846966458450
+    second: CaminataStickman_119
+  - first:
+      213: 1001844827752778238
+    second: CaminataStickman_120
+  - first:
+      213: -3102592216689354492
+    second: CaminataStickman_121
+  - first:
+      213: -2770976292097094420
+    second: CaminataStickman_122
+  - first:
+      213: -4183950521628992433
+    second: CaminataStickman_123
+  - first:
+      213: 435496607356432580
+    second: CaminataStickman_124
+  - first:
+      213: 5388578688218285833
+    second: CaminataStickman_125
+  - first:
+      213: -7006412085215377429
+    second: CaminataStickman_126
+  - first:
+      213: 2669714684092642383
+    second: CaminataStickman_127
+  - first:
+      213: 2254059273429972724
+    second: CaminataStickman_128
+  - first:
+      213: -1714227331030293375
+    second: CaminataStickman_129
+  - first:
+      213: 7734204361323225659
+    second: CaminataStickman_130
+  - first:
+      213: -3928145997439412950
+    second: CaminataStickman_131
+  - first:
+      213: -2429381729428660928
+    second: CaminataStickman_132
+  - first:
+      213: -8735930684092209487
+    second: CaminataStickman_133
+  - first:
+      213: -1173402758930890222
+    second: CaminataStickman_134
+  - first:
+      213: 5402350160544303651
+    second: CaminataStickman_135
+  - first:
+      213: 1079573179987668316
+    second: CaminataStickman_136
+  - first:
+      213: -2954344440606634755
+    second: CaminataStickman_137
+  - first:
+      213: -3761656406159572783
+    second: CaminataStickman_138
+  - first:
+      213: 2263547846354523380
+    second: CaminataStickman_139
+  - first:
+      213: 2703669908229834586
+    second: CaminataStickman_140
+  - first:
+      213: 1335149368629955699
+    second: CaminataStickman_141
+  - first:
+      213: -1952016787434692874
+    second: CaminataStickman_142
+  - first:
+      213: -6279263807643795444
+    second: CaminataStickman_143
+  - first:
+      213: -2101092509898851094
+    second: CaminataStickman_144
+  - first:
+      213: -6241089741292484472
+    second: CaminataStickman_145
+  - first:
+      213: 5115100965399874755
+    second: CaminataStickman_146
+  - first:
+      213: 2913824708190489846
+    second: CaminataStickman_147
+  - first:
+      213: 3927809036068752013
+    second: CaminataStickman_148
+  - first:
+      213: 1594648531702820998
+    second: CaminataStickman_149
+  - first:
+      213: 7431405985896879172
+    second: CaminataStickman_150
+  - first:
+      213: 558744632816743553
+    second: CaminataStickman_151
+  - first:
+      213: -8894669793510345285
+    second: CaminataStickman_152
+  - first:
+      213: 5713332842898267094
+    second: CaminataStickman_153
+  - first:
+      213: -8452490894573220696
+    second: CaminataStickman_154
+  - first:
+      213: -7544924248972336431
+    second: CaminataStickman_155
+  - first:
+      213: 5322559258673294242
+    second: CaminataStickman_156
+  - first:
+      213: -8498037479425543999
+    second: CaminataStickman_157
+  - first:
+      213: -2061051338278103179
+    second: CaminataStickman_158
+  - first:
+      213: -6047478347707153787
+    second: CaminataStickman_159
+  - first:
+      213: -6395340823704783758
+    second: CaminataStickman_160
+  - first:
+      213: 7374008768669551529
+    second: CaminataStickman_161
+  - first:
+      213: -5712992763184226814
+    second: CaminataStickman_162
+  - first:
+      213: -5092945144806199103
+    second: CaminataStickman_163
+  - first:
+      213: -3923553969996775620
+    second: CaminataStickman_164
+  - first:
+      213: 4374171115981854951
+    second: CaminataStickman_165
+  - first:
+      213: 7211538691791688864
+    second: CaminataStickman_166
+  - first:
+      213: 5466908335318857140
+    second: CaminataStickman_167
+  - first:
+      213: -9090270630890614316
+    second: CaminataStickman_168
+  - first:
+      213: -7335316067166773558
+    second: CaminataStickman_169
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 75
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Caminata_01
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 752
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657cfa40abd3d054a99d1441f92d5781
+      internalID: -1136333271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_02
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 752
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c236abb811dcc3945ac1a41c54dbc9b8
+      internalID: -1510418631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_03
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 752
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f9bcc6f2a9aba449cc5419017f31e7
+      internalID: -1105077517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_04
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 752
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 534fa9bb300bec5448077fafa5a7fd28
+      internalID: -495976724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_05
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 386
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf8a07f35fd96c4dbadad147718057d
+      internalID: 1965460122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_06
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 386
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d77240b2ca78048aac06576c7a3ae3
+      internalID: 1458489680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_07
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 386
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0273e19f21f49434b843b965756f57c1
+      internalID: -618123942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_08
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 386
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d54294a06e8b74a8f167e9f59d83d5
+      internalID: 711131532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_09
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 24
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4df76ff9f7be2c49adb4c03ff546a87
+      internalID: 2128656602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_10
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 24
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ce79374a3a7514999209f1a7258a03
+      internalID: -730445420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_11
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 24
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e38302fa5ad05664c827c4609c9cd046
+      internalID: 318830310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caminata_12
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 24
+        width: 174
+        height: 334
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50149703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f8e60cea464c364793de32823441472
+      internalID: 985687845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ae1a0cd030f7b7a4b9807100508b8f42
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Caminata_01: -1136333271
+      Caminata_02: -1510418631
+      Caminata_03: -1105077517
+      Caminata_04: -495976724
+      Caminata_05: 1965460122
+      Caminata_06: 1458489680
+      Caminata_07: -618123942
+      Caminata_08: 711131532
+      Caminata_09: 2128656602
+      Caminata_10: -730445420
+      Caminata_11: 318830310
+      Caminata_12: 985687845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

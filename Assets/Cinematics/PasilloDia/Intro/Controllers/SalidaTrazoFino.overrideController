@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SalidaTrazoFino
+  m_Controller: {fileID: 9100000, guid: d72a3621f6510a54c9a4452533a1c620, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: b8e0b5c180f336d4ba8d5894827787ab, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e75ee6a7d7137d647915a45fb2454729, type: 2}

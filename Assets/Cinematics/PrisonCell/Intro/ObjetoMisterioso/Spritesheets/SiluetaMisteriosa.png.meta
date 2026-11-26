@@ -1,0 +1,1861 @@
+fileFormatVersion: 2
+guid: 944e4f28412de544eb82e7efba1e72e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9116674019601935937
+    second: SiluetaMisteriosa_0
+  - first:
+      213: -4001868188519563909
+    second: SiluetaMisteriosa_1
+  - first:
+      213: -4471770544680778891
+    second: SiluetaMisteriosa_2
+  - first:
+      213: -6411741947050708015
+    second: SiluetaMisteriosa_3
+  - first:
+      213: 3369107170369283858
+    second: SiluetaMisteriosa_4
+  - first:
+      213: 5388525388680113300
+    second: SiluetaMisteriosa_5
+  - first:
+      213: 6298001178808948844
+    second: SiluetaMisteriosa_6
+  - first:
+      213: -4368531583496694235
+    second: SiluetaMisteriosa_7
+  - first:
+      213: -1404607418052136343
+    second: SiluetaMisteriosa_8
+  - first:
+      213: 5104446804674354149
+    second: SiluetaMisteriosa_9
+  - first:
+      213: 9025791042275677649
+    second: SiluetaMisteriosa_10
+  - first:
+      213: 1802738295403366107
+    second: SiluetaMisteriosa_11
+  - first:
+      213: 1819753932819362710
+    second: SiluetaMisteriosa_12
+  - first:
+      213: 5922578842283626826
+    second: SiluetaMisteriosa_13
+  - first:
+      213: 7568263941815471750
+    second: SiluetaMisteriosa_14
+  - first:
+      213: 4178605833088513879
+    second: SiluetaMisteriosa_15
+  - first:
+      213: -1774148328994115823
+    second: SiluetaMisteriosa_16
+  - first:
+      213: -2179895515472465178
+    second: SiluetaMisteriosa_17
+  - first:
+      213: 5246310206046134406
+    second: SiluetaMisteriosa_18
+  - first:
+      213: -444991455610385015
+    second: SiluetaMisteriosa_19
+  - first:
+      213: -4671056050500799666
+    second: SiluetaMisteriosa_20
+  - first:
+      213: -2656334566609223915
+    second: SiluetaMisteriosa_21
+  - first:
+      213: 1417213220004975988
+    second: SiluetaMisteriosa_22
+  - first:
+      213: 8541507186356231870
+    second: SiluetaMisteriosa_23
+  - first:
+      213: 5731383730685430579
+    second: SiluetaMisteriosa_24
+  - first:
+      213: -8948376726225044296
+    second: SiluetaMisteriosa_25
+  - first:
+      213: -2297667493154495791
+    second: SiluetaMisteriosa_26
+  - first:
+      213: -943700009244810950
+    second: SiluetaMisteriosa_27
+  - first:
+      213: 7259443647928449944
+    second: SiluetaMisteriosa_28
+  - first:
+      213: 1337639204210341706
+    second: SiluetaMisteriosa_29
+  - first:
+      213: -7670997349537185117
+    second: SiluetaMisteriosa_30
+  - first:
+      213: 1478955087961747475
+    second: SiluetaMisteriosa_31
+  - first:
+      213: 4048048390986628430
+    second: SiluetaMisteriosa_32
+  - first:
+      213: 2403991286467553362
+    second: SiluetaMisteriosa_33
+  - first:
+      213: 7726512091869947287
+    second: SiluetaMisteriosa_34
+  - first:
+      213: 6305790270707375248
+    second: SiluetaMisteriosa_35
+  - first:
+      213: 1726961127095131653
+    second: SiluetaMisteriosa_36
+  - first:
+      213: 2469261404999403552
+    second: SiluetaMisteriosa_37
+  - first:
+      213: -7947123224885121999
+    second: SiluetaMisteriosa_38
+  - first:
+      213: -1244103219850836297
+    second: SiluetaMisteriosa_39
+  - first:
+      213: 4477887108320910426
+    second: SiluetaMisteriosa_40
+  - first:
+      213: -1425936738815753388
+    second: SiluetaMisteriosa_41
+  - first:
+      213: -7472286938579532446
+    second: SiluetaMisteriosa_42
+  - first:
+      213: -659772903811373169
+    second: SiluetaMisteriosa_43
+  - first:
+      213: -2052462837053494778
+    second: SiluetaMisteriosa_44
+  - first:
+      213: 4793252618215237647
+    second: SiluetaMisteriosa_45
+  - first:
+      213: -3901774699498724183
+    second: SiluetaMisteriosa_46
+  - first:
+      213: 2801885059295261326
+    second: SiluetaMisteriosa_47
+  - first:
+      213: -9192236267382683668
+    second: SiluetaMisteriosa_48
+  - first:
+      213: 2553214884427909033
+    second: SiluetaMisteriosa_49
+  - first:
+      213: 8737970035436015721
+    second: SiluetaMisteriosa_50
+  - first:
+      213: -730705288974071420
+    second: SiluetaMisteriosa_51
+  - first:
+      213: -3962767192225365744
+    second: SiluetaMisteriosa_52
+  - first:
+      213: -5535786234005037367
+    second: SiluetaMisteriosa_53
+  - first:
+      213: 6915655793920619436
+    second: SiluetaMisteriosa_54
+  - first:
+      213: 285311699342651897
+    second: SiluetaMisteriosa_55
+  - first:
+      213: -1967651199840869618
+    second: SiluetaMisteriosa_56
+  - first:
+      213: -8567023868204077701
+    second: SiluetaMisteriosa_57
+  - first:
+      213: 4088721085904074696
+    second: SiluetaMisteriosa_58
+  - first:
+      213: -8994125444017463290
+    second: SiluetaMisteriosa_59
+  - first:
+      213: 6782208478576791614
+    second: SiluetaMisteriosa_60
+  - first:
+      213: 1676260192447792674
+    second: SiluetaMisteriosa_61
+  - first:
+      213: 3216228483192020250
+    second: SiluetaMisteriosa_62
+  - first:
+      213: 7248640321143304515
+    second: SiluetaMisteriosa_63
+  - first:
+      213: 1069497766915660414
+    second: SiluetaMisteriosa_64
+  - first:
+      213: 795613800522836228
+    second: SiluetaMisteriosa_65
+  - first:
+      213: 7240069513659448860
+    second: SiluetaMisteriosa_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_0
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 964
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1189808411b7180800000000000000
+      internalID: -9116674019601935937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_1
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 959
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dfa59d5128678c0800000000000000
+      internalID: -4001868188519563909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_2
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 853
+        width: 83
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5734f3fc16411f1c0800000000000000
+      internalID: -4471770544680778891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_3
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 847
+        width: 199
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d332968baae407a0800000000000000
+      internalID: -6411741947050708015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_4
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 845
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21725140f1971ce20800000000000000
+      internalID: 3369107170369283858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_5
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 877
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ca3779a43e7ca40800000000000000
+      internalID: 5388525388680113300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_6
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 897
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6816e134bef66750800000000000000
+      internalID: 6298001178808948844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_7
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 852
+        width: 151
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526da979babdf53c0800000000000000
+      internalID: -4368531583496694235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_8
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 891
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962bf16cef4d18ce0800000000000000
+      internalID: -1404607418052136343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_9
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 33
+        width: 361
+        height: 881
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb1e770353a6d640800000000000000
+      internalID: 5104446804674354149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 91
+        width: 481
+        height: 802
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d59ebbd12d024d70800000000000000
+      internalID: 9025791042275677649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_11
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 23
+        width: 793
+        height: 836
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6c288adec940910800000000000000
+      internalID: 1802738295403366107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_12
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 811
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69371587f80114910800000000000000
+      internalID: 1819753932819362710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_13
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 846
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a415f80f31a313250800000000000000
+      internalID: 5922578842283626826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_14
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 853
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e0f4ae4ffd70960800000000000000
+      internalID: 7568263941815471750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_15
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 837
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757bd91bdd36df930800000000000000
+      internalID: 4178605833088513879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_16
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 775
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fe37f9e75f067e0800000000000000
+      internalID: -1774148328994115823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_17
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 715
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2fbc804947fb1e0800000000000000
+      internalID: -2179895515472465178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_18
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 711
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680e2e41653aec840800000000000000
+      internalID: 5246310206046134406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_19
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 725
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d4248f0a213d9f0800000000000000
+      internalID: -444991455610385015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_20
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 733
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43f5f735431d2fb0800000000000000
+      internalID: -4671056050500799666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_21
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 729
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f7aa819cdc22bd0800000000000000
+      internalID: -2656334566609223915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_22
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 657
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47552653ae3faa310800000000000000
+      internalID: 1417213220004975988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_23
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 685
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe9539f787898670800000000000000
+      internalID: 8541507186356231870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_24
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 669
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b45fa0327f98f40800000000000000
+      internalID: 5731383730685430579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_25
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 685
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcbbfc27caf0d380800000000000000
+      internalID: -8948376726225044296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_26
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 671
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2609aa69b0d10e0800000000000000
+      internalID: -2297667493154495791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_27
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 561
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a312e6e67dd47e2f0800000000000000
+      internalID: -943700009244810950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 477
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bbdbd1989beb460800000000000000
+      internalID: 7259443647928449944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_29
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 458
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47f794e4cf309210800000000000000
+      internalID: 1337639204210341706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_30
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 452
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a28fd3ad842b8590800000000000000
+      internalID: -7670997349537185117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_31
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 423
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31077b011dd468410800000000000000
+      internalID: 1478955087961747475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_32
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 413
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d795a609e8d2830800000000000000
+      internalID: 4048048390986628430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_33
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 311
+        width: 59
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25868019651bc5120800000000000000
+      internalID: 2403991286467553362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_34
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 335
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7952bac8fc51a3b60800000000000000
+      internalID: 7726512091869947287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_35
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 329
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c90a977daa28750800000000000000
+      internalID: 6305790270707375248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_36
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 327
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ed969cef567f710800000000000000
+      internalID: 1726961127095131653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_37
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 287
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02842964a24944220800000000000000
+      internalID: 2469261404999403552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_38
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 211
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c277a588526b190800000000000000
+      internalID: -7947123224885121999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_39
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 183
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b60fdc86be0cbee0800000000000000
+      internalID: -1244103219850836297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_40
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 215
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cd4c3a996a42e30800000000000000
+      internalID: 4477887108320910426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_41
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 193
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45345ba471e063ce0800000000000000
+      internalID: -1425936738815753388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_42
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 181
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2650d268e9a1d4890800000000000000
+      internalID: -7472286938579532446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_43
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 191
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8725e32a0408d6f0800000000000000
+      internalID: -659772903811373169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_44
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 197
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a6cb29cef2483e0800000000000000
+      internalID: -2052462837053494778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_45
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 163
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f082e6b4cdd058240800000000000000
+      internalID: 4793252618215237647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_46
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 161
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4a5c2559c1ad9c0800000000000000
+      internalID: -3901774699498724183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_47
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 161
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82b4cccd9b42e620800000000000000
+      internalID: 2801885059295261326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_48
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 119
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7413f31dd9e6080800000000000000
+      internalID: -9192236267382683668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_49
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 89
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7c09de867de6320800000000000000
+      internalID: 2553214884427909033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_50
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 75
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960db249371834970800000000000000
+      internalID: 8737970035436015721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_51
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 63
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489833f39630cd5f0800000000000000
+      internalID: -730705288974071420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_52
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 55
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011c5dbfb3c6109c0800000000000000
+      internalID: -3962767192225365744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_53
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 51
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ced1a100cfec23b0800000000000000
+      internalID: -5535786234005037367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_54
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 39
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3b289cd4859ff50800000000000000
+      internalID: 6915655793920619436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_55
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1f4999a71a5f300800000000000000
+      internalID: 285311699342651897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_56
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 47
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e032d97a8af71b4e0800000000000000
+      internalID: -1967651199840869618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_57
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 70
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d27619e21db1980800000000000000
+      internalID: -8567023868204077701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_58
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 61
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c736f62a2e0eb830800000000000000
+      internalID: 4088721085904074696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_59
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 62
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6006904cf827e2380800000000000000
+      internalID: -8994125444017463290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_60
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 69
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3056367dae3f1e50800000000000000
+      internalID: 6782208478576791614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_61
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 53
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2268af983c5434710800000000000000
+      internalID: 1676260192447792674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_62
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 28
+        width: 61
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d5721e3c652ac20800000000000000
+      internalID: 3216228483192020250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_63
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341f15697f7589460800000000000000
+      internalID: 7248640321143304515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_64
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 23
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ad4157d8e97de00800000000000000
+      internalID: 1069497766915660414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_65
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 39
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409ef8649869a0b00800000000000000
+      internalID: 795613800522836228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SiluetaMisteriosa_66
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 45
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e7ec6fcd4e97460800000000000000
+      internalID: 7240069513659448860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SiluetaMisteriosa_0: -9116674019601935937
+      SiluetaMisteriosa_1: -4001868188519563909
+      SiluetaMisteriosa_10: 9025791042275677649
+      SiluetaMisteriosa_11: 1802738295403366107
+      SiluetaMisteriosa_12: 1819753932819362710
+      SiluetaMisteriosa_13: 5922578842283626826
+      SiluetaMisteriosa_14: 7568263941815471750
+      SiluetaMisteriosa_15: 4178605833088513879
+      SiluetaMisteriosa_16: -1774148328994115823
+      SiluetaMisteriosa_17: -2179895515472465178
+      SiluetaMisteriosa_18: 5246310206046134406
+      SiluetaMisteriosa_19: -444991455610385015
+      SiluetaMisteriosa_2: -4471770544680778891
+      SiluetaMisteriosa_20: -4671056050500799666
+      SiluetaMisteriosa_21: -2656334566609223915
+      SiluetaMisteriosa_22: 1417213220004975988
+      SiluetaMisteriosa_23: 8541507186356231870
+      SiluetaMisteriosa_24: 5731383730685430579
+      SiluetaMisteriosa_25: -8948376726225044296
+      SiluetaMisteriosa_26: -2297667493154495791
+      SiluetaMisteriosa_27: -943700009244810950
+      SiluetaMisteriosa_28: 7259443647928449944
+      SiluetaMisteriosa_29: 1337639204210341706
+      SiluetaMisteriosa_3: -6411741947050708015
+      SiluetaMisteriosa_30: -7670997349537185117
+      SiluetaMisteriosa_31: 1478955087961747475
+      SiluetaMisteriosa_32: 4048048390986628430
+      SiluetaMisteriosa_33: 2403991286467553362
+      SiluetaMisteriosa_34: 7726512091869947287
+      SiluetaMisteriosa_35: 6305790270707375248
+      SiluetaMisteriosa_36: 1726961127095131653
+      SiluetaMisteriosa_37: 2469261404999403552
+      SiluetaMisteriosa_38: -7947123224885121999
+      SiluetaMisteriosa_39: -1244103219850836297
+      SiluetaMisteriosa_4: 3369107170369283858
+      SiluetaMisteriosa_40: 4477887108320910426
+      SiluetaMisteriosa_41: -1425936738815753388
+      SiluetaMisteriosa_42: -7472286938579532446
+      SiluetaMisteriosa_43: -659772903811373169
+      SiluetaMisteriosa_44: -2052462837053494778
+      SiluetaMisteriosa_45: 4793252618215237647
+      SiluetaMisteriosa_46: -3901774699498724183
+      SiluetaMisteriosa_47: 2801885059295261326
+      SiluetaMisteriosa_48: -9192236267382683668
+      SiluetaMisteriosa_49: 2553214884427909033
+      SiluetaMisteriosa_5: 5388525388680113300
+      SiluetaMisteriosa_50: 8737970035436015721
+      SiluetaMisteriosa_51: -730705288974071420
+      SiluetaMisteriosa_52: -3962767192225365744
+      SiluetaMisteriosa_53: -5535786234005037367
+      SiluetaMisteriosa_54: 6915655793920619436
+      SiluetaMisteriosa_55: 285311699342651897
+      SiluetaMisteriosa_56: -1967651199840869618
+      SiluetaMisteriosa_57: -8567023868204077701
+      SiluetaMisteriosa_58: 4088721085904074696
+      SiluetaMisteriosa_59: -8994125444017463290
+      SiluetaMisteriosa_6: 6298001178808948844
+      SiluetaMisteriosa_60: 6782208478576791614
+      SiluetaMisteriosa_61: 1676260192447792674
+      SiluetaMisteriosa_62: 3216228483192020250
+      SiluetaMisteriosa_63: 7248640321143304515
+      SiluetaMisteriosa_64: 1069497766915660414
+      SiluetaMisteriosa_65: 795613800522836228
+      SiluetaMisteriosa_66: 7240069513659448860
+      SiluetaMisteriosa_7: -4368531583496694235
+      SiluetaMisteriosa_8: -1404607418052136343
+      SiluetaMisteriosa_9: 5104446804674354149
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

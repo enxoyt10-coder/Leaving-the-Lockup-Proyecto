@@ -1,0 +1,576 @@
+fileFormatVersion: 2
+guid: b05949892b39ac84399e12396a71a122
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2372464957240592026
+    second: ReaccionTrazoFino_0
+  - first:
+      213: -8186075010332909152
+    second: ReaccionTrazoFino_1
+  - first:
+      213: 1467947019952300886
+    second: ReaccionTrazoFino_2
+  - first:
+      213: -4373152118103061526
+    second: ReaccionTrazoFino_3
+  - first:
+      213: -347195881576761847
+    second: ReaccionTrazoFino_4
+  - first:
+      213: 7978421399372012296
+    second: ReaccionTrazoFino_5
+  - first:
+      213: -4256144382894084470
+    second: ReaccionTrazoFino_6
+  - first:
+      213: -7564065488837761342
+    second: ReaccionTrazoFino_7
+  - first:
+      213: 1279688260596058040
+    second: ReaccionTrazoFino_8
+  - first:
+      213: -7992532451311471848
+    second: ReaccionTrazoFino_9
+  - first:
+      213: 2821817975296218702
+    second: ReaccionTrazoFino_10
+  - first:
+      213: 7113159140786909483
+    second: ReaccionTrazoFino_11
+  - first:
+      213: 4230691674720402449
+    second: ReaccionTrazoFino_12
+  - first:
+      213: -994995025990760907
+    second: ReaccionTrazoFino_13
+  - first:
+      213: -6420790685945555540
+    second: ReaccionTrazoFino_14
+  - first:
+      213: -2585859228612271499
+    second: ReaccionTrazoFino_15
+  - first:
+      213: -5446213692182062834
+    second: ReaccionTrazoFino_16
+  - first:
+      213: -1977926499656269794
+    second: ReaccionTrazoFino_17
+  - first:
+      213: -6979229516789154748
+    second: ReaccionTrazoFino_18
+  - first:
+      213: 2818876263836858446
+    second: ReaccionTrazoFino_19
+  - first:
+      213: -4495396217349995226
+    second: ReaccionTrazoFino_20
+  - first:
+      213: 2771648623510636635
+    second: ReaccionTrazoFino_21
+  - first:
+      213: -803642415455660638
+    second: ReaccionTrazoFino_22
+  - first:
+      213: 425047964225993633
+    second: ReaccionTrazoFino_23
+  - first:
+      213: 5576253062370902738
+    second: ReaccionTrazoFino_24
+  - first:
+      213: 6227938411230884023
+    second: ReaccionTrazoFino_25
+  - first:
+      213: 1596188015112011298
+    second: ReaccionTrazoFino_26
+  - first:
+      213: 2999518642707299314
+    second: ReaccionTrazoFino_27
+  - first:
+      213: -8497723135439268385
+    second: ReaccionTrazoFino_28
+  - first:
+      213: 3866762494383370080
+    second: ReaccionTrazoFino_29
+  - first:
+      213: 2971459937479933632
+    second: ReaccionTrazoFino_30
+  - first:
+      213: -153266239934879521
+    second: ReaccionTrazoFino_31
+  - first:
+      213: 9208205038711599879
+    second: ReaccionTrazoFino_32
+  - first:
+      213: -1527750224083040405
+    second: ReaccionTrazoFino_33
+  - first:
+      213: 7707650887858477579
+    second: ReaccionTrazoFino_34
+  - first:
+      213: -4829385488157733296
+    second: ReaccionTrazoFino_35
+  - first:
+      213: 7762847592352841536
+    second: ReaccionTrazoFino_36
+  - first:
+      213: -8644170604288123359
+    second: ReaccionTrazoFino_37
+  - first:
+      213: 4182643576244714706
+    second: ReaccionTrazoFino_38
+  - first:
+      213: 161170888874798353
+    second: ReaccionTrazoFino_39
+  - first:
+      213: -3358983359840787438
+    second: ReaccionTrazoFino_40
+  - first:
+      213: -4046444303805140399
+    second: ReaccionTrazoFino_41
+  - first:
+      213: 4979369609918090554
+    second: ReaccionTrazoFino_42
+  - first:
+      213: -8280208853834557202
+    second: ReaccionTrazoFino_43
+  - first:
+      213: 6847422294272021417
+    second: ReaccionTrazoFino_44
+  - first:
+      213: 8326130738633450461
+    second: ReaccionTrazoFino_45
+  - first:
+      213: 1356217489705618422
+    second: ReaccionTrazoFino_46
+  - first:
+      213: -6359857305511081144
+    second: ReaccionTrazoFino_47
+  - first:
+      213: -1017960098231258472
+    second: ReaccionTrazoFino_48
+  - first:
+      213: 277471899743969791
+    second: ReaccionTrazoFino_49
+  - first:
+      213: 1535977268666946918
+    second: ReaccionTrazoFino_50
+  - first:
+      213: 8718718870629534246
+    second: ReaccionTrazoFino_51
+  - first:
+      213: -7023988016015767108
+    second: ReaccionTrazoFino_52
+  - first:
+      213: -899883144746909081
+    second: ReaccionTrazoFino_53
+  - first:
+      213: -8858550052818444867
+    second: ReaccionTrazoFino_54
+  - first:
+      213: -7379959369327885718
+    second: ReaccionTrazoFino_55
+  - first:
+      213: 7859943551275996854
+    second: ReaccionTrazoFino_56
+  - first:
+      213: -534052123534573928
+    second: ReaccionTrazoFino_57
+  - first:
+      213: 2932654116471773094
+    second: ReaccionTrazoFino_58
+  - first:
+      213: 6602896056063323723
+    second: ReaccionTrazoFino_59
+  - first:
+      213: 66182748580382257
+    second: ReaccionTrazoFino_60
+  - first:
+      213: -3102855575244895243
+    second: ReaccionTrazoFino_61
+  - first:
+      213: -7356790418296255630
+    second: ReaccionTrazoFino_62
+  - first:
+      213: -1506813560598346863
+    second: ReaccionTrazoFino_63
+  - first:
+      213: 1512334182439242605
+    second: ReaccionTrazoFino_64
+  - first:
+      213: 1768197229019217591
+    second: ReaccionTrazoFino_65
+  - first:
+      213: 4971566161220871868
+    second: ReaccionTrazoFino_66
+  - first:
+      213: 91637500718501035
+    second: ReaccionTrazoFino_67
+  - first:
+      213: -2532776480928876090
+    second: ReaccionTrazoFino_68
+  - first:
+      213: 3115827685317282262
+    second: ReaccionTrazoFino_69
+  - first:
+      213: -3330382716169016013
+    second: ReaccionTrazoFino_70
+  - first:
+      213: -1692103388578769843
+    second: ReaccionTrazoFino_71
+  - first:
+      213: -8543329814433624079
+    second: ReaccionTrazoFino_72
+  - first:
+      213: 8122323673742074247
+    second: ReaccionTrazoFino_73
+  - first:
+      213: 4083519886837591472
+    second: ReaccionTrazoFino_74
+  - first:
+      213: 4153860412140489343
+    second: ReaccionTrazoFino_75
+  - first:
+      213: 6545134321770425605
+    second: ReaccionTrazoFino_76
+  - first:
+      213: 2525175483973020104
+    second: ReaccionTrazoFino_77
+  - first:
+      213: 2381501089737621995
+    second: ReaccionTrazoFino_78
+  - first:
+      213: -5448057580945172738
+    second: ReaccionTrazoFino_79
+  - first:
+      213: -2139683011730480263
+    second: ReaccionTrazoFino_80
+  - first:
+      213: 2792472016894968929
+    second: ReaccionTrazoFino_81
+  - first:
+      213: 2865314004370170311
+    second: ReaccionTrazoFino_82
+  - first:
+      213: -7788236939593867548
+    second: ReaccionTrazoFino_83
+  - first:
+      213: -3813600012465557470
+    second: ReaccionTrazoFino_84
+  - first:
+      213: -8813659720946310386
+    second: ReaccionTrazoFino_85
+  - first:
+      213: 8632616826262887517
+    second: ReaccionTrazoFino_86
+  - first:
+      213: -7121281927894113556
+    second: ReaccionTrazoFino_87
+  - first:
+      213: 2233132839695642346
+    second: ReaccionTrazoFino_88
+  - first:
+      213: 5935525384119822614
+    second: ReaccionTrazoFino_89
+  - first:
+      213: 1324987233360416157
+    second: ReaccionTrazoFino_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 34.39931
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pose_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 474
+        width: 443
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb45796495f6efa47a25c0309d1aa92a
+      internalID: 2116254887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_02
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 474
+        width: 444
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc7c1e17da0ec5c49b71d764d8fc9749
+      internalID: -226316882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_03
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 474
+        width: 443
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658d993e273f91349a606c9c19b128a8
+      internalID: 1915365504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_04
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 474
+        width: 444
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e65c14576b166fe4a91d1ca103878a9c
+      internalID: -469013566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 443
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aee7f3cbf39114479580845e49494b8
+      internalID: 835437007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_06
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 29
+        width: 444
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eafeb2cefbb74bd4295a5c6676871c9c
+      internalID: -646690180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_07
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 29
+        width: 443
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da4292db4e3eee46b1a931df28b9663
+      internalID: 1201925470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_08
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 29
+        width: 444
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8692c1019c7c54e4593b49dce88d84d4
+      internalID: 1022325046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46b9cbeb7affaaf479960e95b282321a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pose_01: 2116254887
+      Pose_02: -226316882
+      Pose_03: 1915365504
+      Pose_04: -469013566
+      Pose_05: 835437007
+      Pose_06: -646690180
+      Pose_07: 1201925470
+      Pose_08: 1022325046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

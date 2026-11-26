@@ -1,0 +1,956 @@
+fileFormatVersion: 2
+guid: 58a08ca51830a6f4ba15642c84d4f403
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6509000266682664132
+    second: IdeaYVertido_0
+  - first:
+      213: 7415742521527194468
+    second: IdeaYVertido_1
+  - first:
+      213: -4834308177525431931
+    second: IdeaYVertido_2
+  - first:
+      213: 249094428912186567
+    second: IdeaYVertido_3
+  - first:
+      213: 8598518220919121731
+    second: IdeaYVertido_4
+  - first:
+      213: 8933429005010635856
+    second: IdeaYVertido_5
+  - first:
+      213: 8610975536857237012
+    second: IdeaYVertido_6
+  - first:
+      213: 2140832798871117447
+    second: IdeaYVertido_7
+  - first:
+      213: 326014721545474478
+    second: IdeaYVertido_8
+  - first:
+      213: -3960825519960464833
+    second: IdeaYVertido_9
+  - first:
+      213: 6208692070599432049
+    second: IdeaYVertido_10
+  - first:
+      213: 1579210363421224639
+    second: IdeaYVertido_11
+  - first:
+      213: 7023953747549734652
+    second: IdeaYVertido_12
+  - first:
+      213: 9005485821699559894
+    second: IdeaYVertido_13
+  - first:
+      213: -3233024080505211509
+    second: IdeaYVertido_14
+  - first:
+      213: 5680469141500921034
+    second: IdeaYVertido_15
+  - first:
+      213: 4191656042777481927
+    second: IdeaYVertido_16
+  - first:
+      213: 6115146784877806307
+    second: IdeaYVertido_17
+  - first:
+      213: -1267111161534497542
+    second: IdeaYVertido_18
+  - first:
+      213: 1614268950324767331
+    second: IdeaYVertido_19
+  - first:
+      213: -6070787995090529028
+    second: IdeaYVertido_20
+  - first:
+      213: -6753818496724440252
+    second: IdeaYVertido_21
+  - first:
+      213: -1936149085020303602
+    second: IdeaYVertido_22
+  - first:
+      213: 756653781335960624
+    second: IdeaYVertido_23
+  - first:
+      213: -8200881868531922144
+    second: IdeaYVertido_24
+  - first:
+      213: -3632191728637135756
+    second: IdeaYVertido_25
+  - first:
+      213: -4515029711159413239
+    second: IdeaYVertido_26
+  - first:
+      213: 6224817343289333410
+    second: IdeaYVertido_27
+  - first:
+      213: -204155108484692480
+    second: IdeaYVertido_28
+  - first:
+      213: -7126298728654601342
+    second: IdeaYVertido_29
+  - first:
+      213: 8319764213468415801
+    second: IdeaYVertido_30
+  - first:
+      213: 3077823221198975318
+    second: IdeaYVertido_31
+  - first:
+      213: -4304351341405166092
+    second: IdeaYVertido_32
+  - first:
+      213: 2786136411829690402
+    second: IdeaYVertido_33
+  - first:
+      213: -3055431632402005508
+    second: IdeaYVertido_34
+  - first:
+      213: 2206990357147169675
+    second: IdeaYVertido_35
+  - first:
+      213: -3007555140797469514
+    second: IdeaYVertido_36
+  - first:
+      213: 4950431123233469833
+    second: IdeaYVertido_37
+  - first:
+      213: 7727887639784479942
+    second: IdeaYVertido_38
+  - first:
+      213: -5423355987871113773
+    second: IdeaYVertido_39
+  - first:
+      213: 1719738784917723749
+    second: IdeaYVertido_40
+  - first:
+      213: 1473543646821483625
+    second: IdeaYVertido_41
+  - first:
+      213: -1592719534882189120
+    second: IdeaYVertido_42
+  - first:
+      213: 2286592697784704474
+    second: IdeaYVertido_43
+  - first:
+      213: -6390029671950199480
+    second: IdeaYVertido_44
+  - first:
+      213: 7932910382768678939
+    second: IdeaYVertido_45
+  - first:
+      213: 5211538254705948844
+    second: IdeaYVertido_46
+  - first:
+      213: -8163624387051429931
+    second: IdeaYVertido_47
+  - first:
+      213: -3562872287924525256
+    second: IdeaYVertido_48
+  - first:
+      213: -4807287791398928919
+    second: IdeaYVertido_49
+  - first:
+      213: -7266546443122278864
+    second: IdeaYVertido_50
+  - first:
+      213: 1686566207173049569
+    second: IdeaYVertido_51
+  - first:
+      213: 3426416186712131603
+    second: IdeaYVertido_52
+  - first:
+      213: 5615480240222055023
+    second: IdeaYVertido_53
+  - first:
+      213: -7910764706667403965
+    second: IdeaYVertido_54
+  - first:
+      213: -7610178650400792148
+    second: IdeaYVertido_55
+  - first:
+      213: -3338192060306993410
+    second: IdeaYVertido_56
+  - first:
+      213: 3407791990886061510
+    second: IdeaYVertido_57
+  - first:
+      213: -7878697985712933514
+    second: IdeaYVertido_58
+  - first:
+      213: -897281659513740976
+    second: IdeaYVertido_59
+  - first:
+      213: -8878480485990789570
+    second: IdeaYVertido_60
+  - first:
+      213: 1814644137916439244
+    second: IdeaYVertido_61
+  - first:
+      213: -7122501337899248019
+    second: IdeaYVertido_62
+  - first:
+      213: 5840883306891052115
+    second: IdeaYVertido_63
+  - first:
+      213: -7671190506416039821
+    second: IdeaYVertido_64
+  - first:
+      213: -1447365147264705883
+    second: IdeaYVertido_65
+  - first:
+      213: -1276520962348634507
+    second: IdeaYVertido_66
+  - first:
+      213: -3507830380604798710
+    second: IdeaYVertido_67
+  - first:
+      213: 8206430775650056419
+    second: IdeaYVertido_68
+  - first:
+      213: 81146313172852441
+    second: IdeaYVertido_69
+  - first:
+      213: 8807688804589695846
+    second: IdeaYVertido_70
+  - first:
+      213: 6705682464846426053
+    second: IdeaYVertido_71
+  - first:
+      213: -8861948509143552299
+    second: IdeaYVertido_72
+  - first:
+      213: 5820973891640085500
+    second: IdeaYVertido_73
+  - first:
+      213: 5501694849816371116
+    second: IdeaYVertido_74
+  - first:
+      213: -2184639564238915672
+    second: IdeaYVertido_75
+  - first:
+      213: -8060295198094896946
+    second: IdeaYVertido_76
+  - first:
+      213: 205874360800534955
+    second: IdeaYVertido_77
+  - first:
+      213: -4378261610590754392
+    second: IdeaYVertido_78
+  - first:
+      213: -583078429817651145
+    second: IdeaYVertido_79
+  - first:
+      213: -8251890177006093060
+    second: IdeaYVertido_80
+  - first:
+      213: 2645868912997342943
+    second: IdeaYVertido_81
+  - first:
+      213: 3676841364034434231
+    second: IdeaYVertido_82
+  - first:
+      213: -4316890817874130200
+    second: IdeaYVertido_83
+  - first:
+      213: -4216412608012057832
+    second: IdeaYVertido_84
+  - first:
+      213: 1366961452514706350
+    second: IdeaYVertido_85
+  - first:
+      213: 8709448984693719616
+    second: IdeaYVertido_86
+  - first:
+      213: 943060217924286045
+    second: IdeaYVertido_87
+  - first:
+      213: 7515415635453165893
+    second: IdeaYVertido_88
+  - first:
+      213: 2793321085018083000
+    second: IdeaYVertido_89
+  - first:
+      213: -698752176979888150
+    second: IdeaYVertido_90
+  - first:
+      213: 4112031996310663409
+    second: IdeaYVertido_91
+  - first:
+      213: 8882490263392287676
+    second: IdeaYVertido_92
+  - first:
+      213: -4993450858681616035
+    second: IdeaYVertido_93
+  - first:
+      213: 6936403991422532837
+    second: IdeaYVertido_94
+  - first:
+      213: 3827951505631268253
+    second: IdeaYVertido_95
+  - first:
+      213: -1103339191489417774
+    second: IdeaYVertido_96
+  - first:
+      213: -6881916203786233166
+    second: IdeaYVertido_97
+  - first:
+      213: 1320439971312511544
+    second: IdeaYVertido_98
+  - first:
+      213: 5694532219926589468
+    second: IdeaYVertido_99
+  - first:
+      213: 1348935578861108573
+    second: IdeaYVertido_100
+  - first:
+      213: -4973967682826277235
+    second: IdeaYVertido_101
+  - first:
+      213: -1937447010842038931
+    second: IdeaYVertido_102
+  - first:
+      213: -285152165322395315
+    second: IdeaYVertido_103
+  - first:
+      213: 1115105979171631283
+    second: IdeaYVertido_104
+  - first:
+      213: 8143181160754213180
+    second: IdeaYVertido_105
+  - first:
+      213: -72613814819382107
+    second: IdeaYVertido_106
+  - first:
+      213: 6298058371545307775
+    second: IdeaYVertido_107
+  - first:
+      213: -5562052670887626791
+    second: IdeaYVertido_108
+  - first:
+      213: 3164116666515046140
+    second: IdeaYVertido_109
+  - first:
+      213: 9019210470167638299
+    second: IdeaYVertido_110
+  - first:
+      213: -6861783580955389695
+    second: IdeaYVertido_111
+  - first:
+      213: -3129366039929476726
+    second: IdeaYVertido_112
+  - first:
+      213: 1220819132069538729
+    second: IdeaYVertido_113
+  - first:
+      213: 1665514019060880353
+    second: IdeaYVertido_114
+  - first:
+      213: 697601883496973274
+    second: IdeaYVertido_115
+  - first:
+      213: -1728853623045797064
+    second: IdeaYVertido_116
+  - first:
+      213: -4537968790071621416
+    second: IdeaYVertido_117
+  - first:
+      213: 4768084119170703434
+    second: IdeaYVertido_118
+  - first:
+      213: -1849625188034286869
+    second: IdeaYVertido_119
+  - first:
+      213: 1610923624193432520
+    second: IdeaYVertido_120
+  - first:
+      213: 7241642891459970911
+    second: IdeaYVertido_121
+  - first:
+      213: 8666456892292586394
+    second: IdeaYVertido_122
+  - first:
+      213: 9020385651204366970
+    second: IdeaYVertido_123
+  - first:
+      213: -3655202793390860386
+    second: IdeaYVertido_124
+  - first:
+      213: -5920524749827072329
+    second: IdeaYVertido_125
+  - first:
+      213: -843243730020824902
+    second: IdeaYVertido_126
+  - first:
+      213: 5910167228707591442
+    second: IdeaYVertido_127
+  - first:
+      213: -4009649192321772401
+    second: IdeaYVertido_128
+  - first:
+      213: 1655283986219203869
+    second: IdeaYVertido_129
+  - first:
+      213: 970682254837602025
+    second: IdeaYVertido_130
+  - first:
+      213: 2442599023101315837
+    second: IdeaYVertido_131
+  - first:
+      213: 3476612829002532785
+    second: IdeaYVertido_132
+  - first:
+      213: -4276496075210006436
+    second: IdeaYVertido_133
+  - first:
+      213: -9008252835123800439
+    second: IdeaYVertido_134
+  - first:
+      213: 5867177022919210416
+    second: IdeaYVertido_135
+  - first:
+      213: 6331777226334081496
+    second: IdeaYVertido_136
+  - first:
+      213: 4285209229635871104
+    second: IdeaYVertido_137
+  - first:
+      213: -2235623838574555801
+    second: IdeaYVertido_138
+  - first:
+      213: -9189784449018046979
+    second: IdeaYVertido_139
+  - first:
+      213: -1741549158977995987
+    second: IdeaYVertido_140
+  - first:
+      213: 2277681656112176928
+    second: IdeaYVertido_141
+  - first:
+      213: 7802078831344634187
+    second: IdeaYVertido_142
+  - first:
+      213: -1524639372832499965
+    second: IdeaYVertido_143
+  - first:
+      213: -5307783849743041236
+    second: IdeaYVertido_144
+  - first:
+      213: 5063534522788960115
+    second: IdeaYVertido_145
+  - first:
+      213: -1838386159652958170
+    second: IdeaYVertido_146
+  - first:
+      213: -1642603489746877824
+    second: IdeaYVertido_147
+  - first:
+      213: 2838555157913698410
+    second: IdeaYVertido_148
+  - first:
+      213: 1723115063674146167
+    second: IdeaYVertido_149
+  - first:
+      213: -7484912709548331825
+    second: IdeaYVertido_150
+  - first:
+      213: -839334578702306989
+    second: IdeaYVertido_151
+  - first:
+      213: -6106430158655044842
+    second: IdeaYVertido_152
+  - first:
+      213: 7712994600488424485
+    second: IdeaYVertido_153
+  - first:
+      213: 4653885110537331959
+    second: IdeaYVertido_154
+  - first:
+      213: 246435794707413953
+    second: IdeaYVertido_155
+  - first:
+      213: 2388725599642197993
+    second: IdeaYVertido_156
+  - first:
+      213: -5643941223864098523
+    second: IdeaYVertido_157
+  - first:
+      213: 6407994052418501979
+    second: IdeaYVertido_158
+  - first:
+      213: 6035427478072199457
+    second: IdeaYVertido_159
+  - first:
+      213: -9194188431499293171
+    second: IdeaYVertido_160
+  - first:
+      213: 5399822954631696194
+    second: IdeaYVertido_161
+  - first:
+      213: 8155226527627504544
+    second: IdeaYVertido_162
+  - first:
+      213: -8097496026641091951
+    second: IdeaYVertido_163
+  - first:
+      213: 505424048146440260
+    second: IdeaYVertido_164
+  - first:
+      213: 8625739850468949251
+    second: IdeaYVertido_165
+  - first:
+      213: 7276137118851435653
+    second: IdeaYVertido_166
+  - first:
+      213: -2740394427070640366
+    second: IdeaYVertido_167
+  - first:
+      213: -8016718006876601592
+    second: IdeaYVertido_168
+  - first:
+      213: 6612327539228190903
+    second: IdeaYVertido_169
+  - first:
+      213: -443136574533471060
+    second: IdeaYVertido_170
+  - first:
+      213: 5918330319780267899
+    second: IdeaYVertido_171
+  - first:
+      213: -3613006209759482884
+    second: IdeaYVertido_172
+  - first:
+      213: 6733668042910014526
+    second: IdeaYVertido_173
+  - first:
+      213: -8679978740971234591
+    second: IdeaYVertido_174
+  - first:
+      213: -4079885995468596237
+    second: IdeaYVertido_175
+  - first:
+      213: 3747042785646623667
+    second: IdeaYVertido_176
+  - first:
+      213: 2817554274070061914
+    second: IdeaYVertido_177
+  - first:
+      213: 7943099495403610004
+    second: IdeaYVertido_178
+  - first:
+      213: -5196210788129939298
+    second: IdeaYVertido_179
+  - first:
+      213: 2881910572285542641
+    second: IdeaYVertido_180
+  - first:
+      213: 551352664468076673
+    second: IdeaYVertido_181
+  - first:
+      213: 2495152043903552873
+    second: IdeaYVertido_182
+  - first:
+      213: -7952750104987075789
+    second: IdeaYVertido_183
+  - first:
+      213: 1801478603832167679
+    second: IdeaYVertido_184
+  - first:
+      213: -7736763644470528204
+    second: IdeaYVertido_185
+  - first:
+      213: -3806276566867276514
+    second: IdeaYVertido_186
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 82.16867
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pose_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f1e9409f824449498570590a46d7d2d
+      internalID: 41465890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_02
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 736
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d171168f72bab7e4caef3c89ab249df1
+      internalID: -709181864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_03
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 736
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd62d3006abeefe48ac659aa6cbd9e4c
+      internalID: -304984263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_04
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 736
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2de382f9ca54b934cb073a095be3ad04
+      internalID: -905026305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 373
+        width: 362
+        height: 348
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d5edc7854763747a9d67c1c0085557
+      internalID: -1855168915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_06
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 373
+        width: 362
+        height: 348
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0319e54f64f142b4a818cdeb9212d5ac
+      internalID: 1142739853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_07
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 373
+        width: 362
+        height: 348
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987a8c5710b926540a23a33497bb0cba
+      internalID: 1796886797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_08
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 373
+        width: 362
+        height: 348
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197ece322e6b5d74aaa01c269bbb3340
+      internalID: 1320484220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b446aba2ae4d5447af081c2b7a3061c
+      internalID: -66561819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_10
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 11
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a67ce461ecae242850bd0f00ef3ab1
+      internalID: 248359825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_11
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 11
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e41a4e7b09931f4b861dec69d7281b5
+      internalID: -668472392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_12
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 11
+        width: 362
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84a2ad5da37d58c4b8b278233f7afa88
+      internalID: 2101730334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 27cd2736977db624b9ab089058f15296
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pose_01: 41465890
+      Pose_02: -709181864
+      Pose_03: -304984263
+      Pose_04: -905026305
+      Pose_05: -1855168915
+      Pose_06: 1142739853
+      Pose_07: 1796886797
+      Pose_08: 1320484220
+      Pose_09: -66561819
+      Pose_10: 248359825
+      Pose_11: -668472392
+      Pose_12: 2101730334
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

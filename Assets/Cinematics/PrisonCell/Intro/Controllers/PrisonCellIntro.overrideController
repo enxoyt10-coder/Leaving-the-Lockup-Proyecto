@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PrisonCellIntro
+  m_Controller: {fileID: 9100000, guid: 3a1dbc2f137bc484bb21826d937a9fa6, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 13b0472ddf6d39d46b2f7435b8c53e55, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b41b6496dbf88cd4c9978a55f5d60f6d, type: 2}

@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: HorquillaTrazoFino
+  m_Controller: {fileID: 9100000, guid: 13ae62f9b29af504eaf6ab7c01685923, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d6248554bc6175246a72131e12648ee6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 36d8f563e9d30ad4db2c048f49f40b0c, type: 2}

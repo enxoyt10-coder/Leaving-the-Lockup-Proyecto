@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PrisonCellIntroTrazoFino
+  m_Controller: {fileID: 9100000, guid: 3a1dbc2f137bc484bb21826d937a9fa6, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d6248554bc6175246a72131e12648ee6, type: 2}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: 7400000, guid: ea2a3e2dd6a2b9d4e83900a71f7db63f, type: 2}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: 7400000, guid: 178b933911fcce54ebe591f2d7e95e17, type: 2}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: 7400000, guid: e03d75cca45edb8448a81bcfa43f615e, type: 2}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: 7400000, guid: 13b0472ddf6d39d46b2f7435b8c53e55, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4a888e40257e56646a15e45f4117807a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 72828b86144b11f4bb9f1a8be1b3d744, type: 2}
+    m_OverrideClip: {fileID: 0}

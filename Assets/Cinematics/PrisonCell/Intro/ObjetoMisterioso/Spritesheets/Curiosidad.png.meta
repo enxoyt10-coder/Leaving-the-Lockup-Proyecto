@@ -1,0 +1,925 @@
+fileFormatVersion: 2
+guid: 02d1ac556e6aa3b48891c03f71b27f8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6857902951810910041
+    second: Curiosidad_0
+  - first:
+      213: 6635484533395052186
+    second: Curiosidad_1
+  - first:
+      213: -6909927743463898780
+    second: Curiosidad_2
+  - first:
+      213: 3128662020956829947
+    second: Curiosidad_3
+  - first:
+      213: 1811827114840960012
+    second: Curiosidad_4
+  - first:
+      213: -3852315403589350671
+    second: Curiosidad_5
+  - first:
+      213: -6761699110634859166
+    second: Curiosidad_6
+  - first:
+      213: 3818618215187086876
+    second: Curiosidad_7
+  - first:
+      213: 8261234841680074093
+    second: Curiosidad_8
+  - first:
+      213: 5696475033957733986
+    second: Curiosidad_9
+  - first:
+      213: -7265255700938512190
+    second: Curiosidad_10
+  - first:
+      213: -5387780968909034214
+    second: Curiosidad_11
+  - first:
+      213: 3430379085606446385
+    second: Curiosidad_12
+  - first:
+      213: -7237319286978412891
+    second: Curiosidad_13
+  - first:
+      213: -5546013878633609447
+    second: Curiosidad_14
+  - first:
+      213: 8029000761966461554
+    second: Curiosidad_15
+  - first:
+      213: 3105056963648555887
+    second: Curiosidad_16
+  - first:
+      213: 6609724601444531121
+    second: Curiosidad_17
+  - first:
+      213: 2296703381309775499
+    second: Curiosidad_18
+  - first:
+      213: -31400274909654184
+    second: Curiosidad_19
+  - first:
+      213: -1099588249138228925
+    second: Curiosidad_20
+  - first:
+      213: -772375657487328196
+    second: Curiosidad_21
+  - first:
+      213: 2604533690846146599
+    second: Curiosidad_22
+  - first:
+      213: -5660831422247567614
+    second: Curiosidad_23
+  - first:
+      213: 1609625632912623239
+    second: Curiosidad_24
+  - first:
+      213: 8478154016201005123
+    second: Curiosidad_25
+  - first:
+      213: -849889868775667293
+    second: Curiosidad_26
+  - first:
+      213: 5099792643083896838
+    second: Curiosidad_27
+  - first:
+      213: -1588109491334863829
+    second: Curiosidad_28
+  - first:
+      213: -2293918445058972720
+    second: Curiosidad_29
+  - first:
+      213: 5132574671859574943
+    second: Curiosidad_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Curiosidad_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 426
+        width: 356
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957cac2666a2c2f50800000000000000
+      internalID: 6857902951810910041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_1
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 438
+        width: 285
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a965c9dd60af51c50800000000000000
+      internalID: 6635484533395052186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_2
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 821
+        width: 59
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461c733e3510b10a0800000000000000
+      internalID: -6909927743463898780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_3
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 430
+        width: 333
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8336d188d3b6b20800000000000000
+      internalID: 3128662020956829947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_4
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 851
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c24865927e42910800000000000000
+      internalID: 1811827114840960012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_5
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 426
+        width: 273
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa8a460d83d98ac0800000000000000
+      internalID: -3852315403589350671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_6
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 763
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265d880eb7e9922a0800000000000000
+      internalID: -6761699110634859166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_7
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 757
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1eff09e8057ef430800000000000000
+      internalID: 3818618215187086876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_8
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 620
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65db60915dc5a270800000000000000
+      internalID: 8261234841680074093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_9
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 571
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2669ee6bcd1fd0f40800000000000000
+      internalID: 5696475033957733986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_10
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 573
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8ad27de60ac2b90800000000000000
+      internalID: -7265255700938512190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_11
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 563
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d219421c1ca35b0800000000000000
+      internalID: -5387780968909034214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_12
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 438
+        width: 88
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135608a7a972b9f20800000000000000
+      internalID: 3430379085606446385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_13
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 566
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae71951470ef8b90800000000000000
+      internalID: -7237319286978412891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_14
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 555
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91748ace2c99803b0800000000000000
+      internalID: -5546013878633609447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_15
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 577
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2720a5e47adbc6f60800000000000000
+      internalID: 8029000761966461554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_16
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 563
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b00ad6bd0671b20800000000000000
+      internalID: 3105056963648555887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_17
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 467
+        width: 104
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbf24451857abb50800000000000000
+      internalID: 6609724601444531121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_18
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 517
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e586d8e878fdf10800000000000000
+      internalID: 2296703381309775499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_19
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 17
+        width: 348
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8531928cd91709ff0800000000000000
+      internalID: -31400274909654184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_20
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 13
+        width: 345
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3411ce2305a7db0f0800000000000000
+      internalID: -1099588249138228925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_21
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 19
+        width: 320
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c1f468e68f745f0800000000000000
+      internalID: -772375657487328196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_22
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 17
+        width: 383
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720fb68a799252420800000000000000
+      internalID: 2604533690846146599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_23
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 338
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f709750dfa071b0800000000000000
+      internalID: -5660831422247567614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_24
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 344
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786ce172cf9865610800000000000000
+      internalID: 1609625632912623239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_25
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 112
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34856b6982478a570800000000000000
+      internalID: 8478154016201005123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_26
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 113
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a94c61daa59434f0800000000000000
+      internalID: -849889868775667293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_27
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 98
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6088a27936a16c640800000000000000
+      internalID: 5099792643083896838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_28
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 106
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b242f80f4d6e5f9e0800000000000000
+      internalID: -1588109491334863829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_29
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 96
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d32b82f35d5a20e0800000000000000
+      internalID: -2293918445058972720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curiosidad_30
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 59
+        width: 75
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f986b5378719a3740800000000000000
+      internalID: 5132574671859574943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Curiosidad_0: 6857902951810910041
+      Curiosidad_1: 6635484533395052186
+      Curiosidad_10: -7265255700938512190
+      Curiosidad_11: -5387780968909034214
+      Curiosidad_12: 3430379085606446385
+      Curiosidad_13: -7237319286978412891
+      Curiosidad_14: -5546013878633609447
+      Curiosidad_15: 8029000761966461554
+      Curiosidad_16: 3105056963648555887
+      Curiosidad_17: 6609724601444531121
+      Curiosidad_18: 2296703381309775499
+      Curiosidad_19: -31400274909654184
+      Curiosidad_2: -6909927743463898780
+      Curiosidad_20: -1099588249138228925
+      Curiosidad_21: -772375657487328196
+      Curiosidad_22: 2604533690846146599
+      Curiosidad_23: -5660831422247567614
+      Curiosidad_24: 1609625632912623239
+      Curiosidad_25: 8478154016201005123
+      Curiosidad_26: -849889868775667293
+      Curiosidad_27: 5099792643083896838
+      Curiosidad_28: -1588109491334863829
+      Curiosidad_29: -2293918445058972720
+      Curiosidad_3: 3128662020956829947
+      Curiosidad_30: 5132574671859574943
+      Curiosidad_4: 1811827114840960012
+      Curiosidad_5: -3852315403589350671
+      Curiosidad_6: -6761699110634859166
+      Curiosidad_7: 3818618215187086876
+      Curiosidad_8: 8261234841680074093
+      Curiosidad_9: 5696475033957733986
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

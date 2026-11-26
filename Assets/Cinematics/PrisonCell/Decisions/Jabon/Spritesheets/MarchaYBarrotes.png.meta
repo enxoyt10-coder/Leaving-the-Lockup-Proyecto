@@ -1,0 +1,731 @@
+fileFormatVersion: 2
+guid: b66b7825a5220df4b948695e04640b32
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5838318227533439865
+    second: MarchaYBarrotes_0
+  - first:
+      213: 2513898402928650168
+    second: MarchaYBarrotes_1
+  - first:
+      213: 868074775280880011
+    second: MarchaYBarrotes_2
+  - first:
+      213: 8398853004915948526
+    second: MarchaYBarrotes_3
+  - first:
+      213: 1409677259841211084
+    second: MarchaYBarrotes_4
+  - first:
+      213: 8161786842081172710
+    second: MarchaYBarrotes_5
+  - first:
+      213: 304993978479027906
+    second: MarchaYBarrotes_6
+  - first:
+      213: 2487055447086668536
+    second: MarchaYBarrotes_7
+  - first:
+      213: -3855795171980603797
+    second: MarchaYBarrotes_8
+  - first:
+      213: 2217890435366253573
+    second: MarchaYBarrotes_9
+  - first:
+      213: -5694132944112824880
+    second: MarchaYBarrotes_10
+  - first:
+      213: 8912127126605604860
+    second: MarchaYBarrotes_11
+  - first:
+      213: -4305533563573893658
+    second: MarchaYBarrotes_12
+  - first:
+      213: 6721315442155088187
+    second: MarchaYBarrotes_13
+  - first:
+      213: -2433175347346903077
+    second: MarchaYBarrotes_14
+  - first:
+      213: 363797990513149344
+    second: MarchaYBarrotes_15
+  - first:
+      213: 8555059128528549847
+    second: MarchaYBarrotes_16
+  - first:
+      213: 3178736189256363216
+    second: MarchaYBarrotes_17
+  - first:
+      213: 4437807933794756093
+    second: MarchaYBarrotes_18
+  - first:
+      213: 5110680657114609729
+    second: MarchaYBarrotes_19
+  - first:
+      213: 6729769202186621006
+    second: MarchaYBarrotes_20
+  - first:
+      213: 7198373501459418980
+    second: MarchaYBarrotes_21
+  - first:
+      213: -682104844318926174
+    second: MarchaYBarrotes_22
+  - first:
+      213: 1293560511277206149
+    second: MarchaYBarrotes_23
+  - first:
+      213: 2886392437020198305
+    second: MarchaYBarrotes_24
+  - first:
+      213: 8769408848786350537
+    second: MarchaYBarrotes_25
+  - first:
+      213: 8186691302848117035
+    second: MarchaYBarrotes_26
+  - first:
+      213: -8683713474343570461
+    second: MarchaYBarrotes_27
+  - first:
+      213: 2512496408876420190
+    second: MarchaYBarrotes_28
+  - first:
+      213: 5004859676919999649
+    second: MarchaYBarrotes_29
+  - first:
+      213: -2122829292063759393
+    second: MarchaYBarrotes_30
+  - first:
+      213: 4413609352825877019
+    second: MarchaYBarrotes_31
+  - first:
+      213: -4248513409516440219
+    second: MarchaYBarrotes_32
+  - first:
+      213: -1550421247994540140
+    second: MarchaYBarrotes_33
+  - first:
+      213: 1682941346650938678
+    second: MarchaYBarrotes_34
+  - first:
+      213: -8419953230019534722
+    second: MarchaYBarrotes_35
+  - first:
+      213: 8022106615138440171
+    second: MarchaYBarrotes_36
+  - first:
+      213: 3660911932507503759
+    second: MarchaYBarrotes_37
+  - first:
+      213: 1479231568007778226
+    second: MarchaYBarrotes_38
+  - first:
+      213: -6613569446966516152
+    second: MarchaYBarrotes_39
+  - first:
+      213: 1288876057286817306
+    second: MarchaYBarrotes_40
+  - first:
+      213: -8082495063143229506
+    second: MarchaYBarrotes_41
+  - first:
+      213: 6666136779385581372
+    second: MarchaYBarrotes_42
+  - first:
+      213: 612979745691310875
+    second: MarchaYBarrotes_43
+  - first:
+      213: -1861509264792198985
+    second: MarchaYBarrotes_44
+  - first:
+      213: -4975523210641681477
+    second: MarchaYBarrotes_45
+  - first:
+      213: -8983115811929901530
+    second: MarchaYBarrotes_46
+  - first:
+      213: -1589545296874222117
+    second: MarchaYBarrotes_47
+  - first:
+      213: -355367637037397958
+    second: MarchaYBarrotes_48
+  - first:
+      213: -7620555379042619013
+    second: MarchaYBarrotes_49
+  - first:
+      213: -8868648942106663996
+    second: MarchaYBarrotes_50
+  - first:
+      213: 2731555730105902574
+    second: MarchaYBarrotes_51
+  - first:
+      213: 7116709110927604085
+    second: MarchaYBarrotes_52
+  - first:
+      213: -4835515269065810875
+    second: MarchaYBarrotes_53
+  - first:
+      213: -1951801429941421054
+    second: MarchaYBarrotes_54
+  - first:
+      213: -1144875316663541765
+    second: MarchaYBarrotes_55
+  - first:
+      213: 3024333359555811786
+    second: MarchaYBarrotes_56
+  - first:
+      213: -1678112369506599091
+    second: MarchaYBarrotes_57
+  - first:
+      213: 8032852649755526744
+    second: MarchaYBarrotes_58
+  - first:
+      213: -8719211969248391514
+    second: MarchaYBarrotes_59
+  - first:
+      213: 466769668867793658
+    second: MarchaYBarrotes_60
+  - first:
+      213: 7408693440044748691
+    second: MarchaYBarrotes_61
+  - first:
+      213: 8472513734128852413
+    second: MarchaYBarrotes_62
+  - first:
+      213: 1303117104505593309
+    second: MarchaYBarrotes_63
+  - first:
+      213: -5595753582468107223
+    second: MarchaYBarrotes_64
+  - first:
+      213: -9009091450323648862
+    second: MarchaYBarrotes_65
+  - first:
+      213: -8569238096786146048
+    second: MarchaYBarrotes_66
+  - first:
+      213: -4238535518370828378
+    second: MarchaYBarrotes_67
+  - first:
+      213: 8765473076312732517
+    second: MarchaYBarrotes_68
+  - first:
+      213: -173825661006413399
+    second: MarchaYBarrotes_69
+  - first:
+      213: -8330444743019154590
+    second: MarchaYBarrotes_70
+  - first:
+      213: -2030516694455193440
+    second: MarchaYBarrotes_71
+  - first:
+      213: 6337398701397144299
+    second: MarchaYBarrotes_72
+  - first:
+      213: 3970176461208905498
+    second: MarchaYBarrotes_73
+  - first:
+      213: -7014488949575798591
+    second: MarchaYBarrotes_74
+  - first:
+      213: -9093076884164506370
+    second: MarchaYBarrotes_75
+  - first:
+      213: 6236157731848566208
+    second: MarchaYBarrotes_76
+  - first:
+      213: -8360996996941018005
+    second: MarchaYBarrotes_77
+  - first:
+      213: -454434342052276233
+    second: MarchaYBarrotes_78
+  - first:
+      213: -5905673403325008870
+    second: MarchaYBarrotes_79
+  - first:
+      213: -3698382662577924943
+    second: MarchaYBarrotes_80
+  - first:
+      213: -4119024375824050704
+    second: MarchaYBarrotes_81
+  - first:
+      213: -1467387683273460304
+    second: MarchaYBarrotes_82
+  - first:
+      213: 1162230672249916353
+    second: MarchaYBarrotes_83
+  - first:
+      213: -6430569669540088964
+    second: MarchaYBarrotes_84
+  - first:
+      213: -2513468162178239909
+    second: MarchaYBarrotes_85
+  - first:
+      213: -1645776101392238989
+    second: MarchaYBarrotes_86
+  - first:
+      213: -990002618715693958
+    second: MarchaYBarrotes_87
+  - first:
+      213: -387255554411536447
+    second: MarchaYBarrotes_88
+  - first:
+      213: 4614767539436739110
+    second: MarchaYBarrotes_89
+  - first:
+      213: -6635847469591107616
+    second: MarchaYBarrotes_90
+  - first:
+      213: 1283813588270195395
+    second: MarchaYBarrotes_91
+  - first:
+      213: -1310760266276692722
+    second: MarchaYBarrotes_92
+  - first:
+      213: -4821744678442377001
+    second: MarchaYBarrotes_93
+  - first:
+      213: 4468906185080061819
+    second: MarchaYBarrotes_94
+  - first:
+      213: 3889652000419271408
+    second: MarchaYBarrotes_95
+  - first:
+      213: 897785409601437295
+    second: MarchaYBarrotes_96
+  - first:
+      213: -6348135773262494571
+    second: MarchaYBarrotes_97
+  - first:
+      213: -433398446091721547
+    second: MarchaYBarrotes_98
+  - first:
+      213: -8846093873785463064
+    second: MarchaYBarrotes_99
+  - first:
+      213: 775075089987971829
+    second: MarchaYBarrotes_100
+  - first:
+      213: 8067179103640793143
+    second: MarchaYBarrotes_101
+  - first:
+      213: -8425604804017947705
+    second: MarchaYBarrotes_102
+  - first:
+      213: -5387126587042638245
+    second: MarchaYBarrotes_103
+  - first:
+      213: 1895018017953865519
+    second: MarchaYBarrotes_104
+  - first:
+      213: -3746648147437154695
+    second: MarchaYBarrotes_105
+  - first:
+      213: -6310793225084084039
+    second: MarchaYBarrotes_106
+  - first:
+      213: 6860850932798574515
+    second: MarchaYBarrotes_107
+  - first:
+      213: -7706738059991871369
+    second: MarchaYBarrotes_108
+  - first:
+      213: -4654756583685405725
+    second: MarchaYBarrotes_109
+  - first:
+      213: -2135932604848526743
+    second: MarchaYBarrotes_110
+  - first:
+      213: 2940907556343072315
+    second: MarchaYBarrotes_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80.72289
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pose_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 738
+        width: 362
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12245003741ecc4fadece5376c3e65a
+      internalID: 1170131246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_02
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 738
+        width: 362
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eb81f68458987c40822d446c4ea1fd3
+      internalID: -1636613113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_03
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 738
+        width: 362
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040b569ccc141144e8d607efb53bd4a4
+      internalID: 860359473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_04
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 738
+        width: 362
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75836a1bc47caa64099a3c19dbcae98b
+      internalID: -209381550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 814bb6cf9d22c1e42b7be748e19f9213
+      internalID: -489970099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_06
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 380
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104a3691f6267bd4db8bfcaf8abeed83
+      internalID: 153123379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_07
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 380
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a15944dbe0e0ed6469a8741fbadb79c2
+      internalID: -972444327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_08
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 380
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1aea98325cbac43a816c9b6bd385c4
+      internalID: 1243290472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f55fe7a34d8744c8ca304ffd920734
+      internalID: -2044315650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_10
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 18
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c2ae80f2f3c034d9b5c201a6556a5f
+      internalID: 1944560463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_11
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 18
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8bc331e943f0af42b133e0bf823bbb6
+      internalID: 1816117058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_12
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 18
+        width: 362
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebbf1e5de379124f8696140600057f0
+      internalID: 918970344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 08f552febb6730e42b89852c4f19769e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pose_01: 1170131246
+      Pose_02: -1636613113
+      Pose_03: 860359473
+      Pose_04: -209381550
+      Pose_05: -489970099
+      Pose_06: 153123379
+      Pose_07: -972444327
+      Pose_08: 1243290472
+      Pose_09: -2044315650
+      Pose_10: 1944560463
+      Pose_11: 1816117058
+      Pose_12: 918970344
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

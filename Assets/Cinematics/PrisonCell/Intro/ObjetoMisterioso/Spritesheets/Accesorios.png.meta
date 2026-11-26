@@ -1,0 +1,3317 @@
+fileFormatVersion: 2
+guid: ce48ac9fdc25a12468036f3194342c46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3834501286239936994
+    second: Accesorios_0
+  - first:
+      213: 8873237247595338332
+    second: Accesorios_1
+  - first:
+      213: -5708845494353773205
+    second: Accesorios_2
+  - first:
+      213: 8501214241528362443
+    second: Accesorios_3
+  - first:
+      213: -231232001961284781
+    second: Accesorios_4
+  - first:
+      213: -6530399750854427168
+    second: Accesorios_5
+  - first:
+      213: -5301972694228246524
+    second: Accesorios_6
+  - first:
+      213: -4556949813525229501
+    second: Accesorios_7
+  - first:
+      213: -6269301423783684250
+    second: Accesorios_8
+  - first:
+      213: 6422767647907878309
+    second: Accesorios_9
+  - first:
+      213: -1206860273353137398
+    second: Accesorios_10
+  - first:
+      213: -7615468521977323068
+    second: Accesorios_11
+  - first:
+      213: 497937851780348971
+    second: Accesorios_12
+  - first:
+      213: 4983546905183215523
+    second: Accesorios_13
+  - first:
+      213: 2393852110325119423
+    second: Accesorios_14
+  - first:
+      213: -2628909474595872030
+    second: Accesorios_15
+  - first:
+      213: 3764692958734935144
+    second: Accesorios_16
+  - first:
+      213: -7689821958617152647
+    second: Accesorios_17
+  - first:
+      213: 6604629415030964716
+    second: Accesorios_18
+  - first:
+      213: -8649466993746897966
+    second: Accesorios_19
+  - first:
+      213: 940919454685427886
+    second: Accesorios_20
+  - first:
+      213: -6108315243330106725
+    second: Accesorios_21
+  - first:
+      213: 6539058650287809321
+    second: Accesorios_22
+  - first:
+      213: -469323028388717696
+    second: Accesorios_23
+  - first:
+      213: -6224276062944248244
+    second: Accesorios_24
+  - first:
+      213: -5553660156669554020
+    second: Accesorios_25
+  - first:
+      213: 7740000617303902840
+    second: Accesorios_26
+  - first:
+      213: 7036837910498563259
+    second: Accesorios_27
+  - first:
+      213: 8772253570360654965
+    second: Accesorios_28
+  - first:
+      213: 455894514795324647
+    second: Accesorios_29
+  - first:
+      213: -9014144715943804329
+    second: Accesorios_30
+  - first:
+      213: -5328544352749892614
+    second: Accesorios_31
+  - first:
+      213: 5620523976851673788
+    second: Accesorios_32
+  - first:
+      213: 1480521328755604496
+    second: Accesorios_33
+  - first:
+      213: 3930914955864631665
+    second: Accesorios_34
+  - first:
+      213: -2400538548780155713
+    second: Accesorios_35
+  - first:
+      213: -5496940926197314719
+    second: Accesorios_36
+  - first:
+      213: -5375897839324307213
+    second: Accesorios_37
+  - first:
+      213: -6716164586536958433
+    second: Accesorios_38
+  - first:
+      213: 2732082426888691933
+    second: Accesorios_39
+  - first:
+      213: -2727082999335094713
+    second: Accesorios_40
+  - first:
+      213: 2651382138188539596
+    second: Accesorios_41
+  - first:
+      213: -7544913775507633833
+    second: Accesorios_42
+  - first:
+      213: 5800917151380491219
+    second: Accesorios_43
+  - first:
+      213: 1009255548743577710
+    second: Accesorios_44
+  - first:
+      213: 2346060014304899619
+    second: Accesorios_45
+  - first:
+      213: -5951042220563985943
+    second: Accesorios_46
+  - first:
+      213: -9182408629169011068
+    second: Accesorios_47
+  - first:
+      213: 1550374821855087586
+    second: Accesorios_48
+  - first:
+      213: -3168020307973591553
+    second: Accesorios_49
+  - first:
+      213: 2077382144077067199
+    second: Accesorios_50
+  - first:
+      213: -5766997630531539965
+    second: Accesorios_51
+  - first:
+      213: 5643910450814474588
+    second: Accesorios_52
+  - first:
+      213: -7693524777961477065
+    second: Accesorios_53
+  - first:
+      213: 2272575306894151023
+    second: Accesorios_54
+  - first:
+      213: 8582043520757635962
+    second: Accesorios_55
+  - first:
+      213: -2436102379465547586
+    second: Accesorios_56
+  - first:
+      213: -7686996690269209420
+    second: Accesorios_57
+  - first:
+      213: 7226171958474758726
+    second: Accesorios_58
+  - first:
+      213: 4436158467348522943
+    second: Accesorios_59
+  - first:
+      213: 8573877465229802462
+    second: Accesorios_60
+  - first:
+      213: 6252550691718350842
+    second: Accesorios_61
+  - first:
+      213: 8528958072335898954
+    second: Accesorios_62
+  - first:
+      213: -3562771764441431215
+    second: Accesorios_63
+  - first:
+      213: 3315405495529464687
+    second: Accesorios_64
+  - first:
+      213: 6537548565824899674
+    second: Accesorios_65
+  - first:
+      213: -4482512271773223422
+    second: Accesorios_66
+  - first:
+      213: 33914714140216155
+    second: Accesorios_67
+  - first:
+      213: 7254603514879748019
+    second: Accesorios_68
+  - first:
+      213: 8497242056154414917
+    second: Accesorios_69
+  - first:
+      213: -2715363711072200959
+    second: Accesorios_70
+  - first:
+      213: 8212250162397723545
+    second: Accesorios_71
+  - first:
+      213: -3349331243128790764
+    second: Accesorios_72
+  - first:
+      213: 3774731134193504037
+    second: Accesorios_73
+  - first:
+      213: 3171126680881358716
+    second: Accesorios_74
+  - first:
+      213: -7541185915153967624
+    second: Accesorios_75
+  - first:
+      213: -5789294961371858812
+    second: Accesorios_76
+  - first:
+      213: -4831536094290198820
+    second: Accesorios_77
+  - first:
+      213: -2678386033866359826
+    second: Accesorios_78
+  - first:
+      213: 8275374153112353611
+    second: Accesorios_79
+  - first:
+      213: 6916969976180744246
+    second: Accesorios_80
+  - first:
+      213: -4553729572664383048
+    second: Accesorios_81
+  - first:
+      213: -7437393814358277131
+    second: Accesorios_82
+  - first:
+      213: -7661085683597458434
+    second: Accesorios_83
+  - first:
+      213: -7409524682885423488
+    second: Accesorios_84
+  - first:
+      213: 6023721041425674881
+    second: Accesorios_85
+  - first:
+      213: 3799341723067232322
+    second: Accesorios_86
+  - first:
+      213: 5569417712409412654
+    second: Accesorios_87
+  - first:
+      213: 1583946103099071721
+    second: Accesorios_88
+  - first:
+      213: 3519252088514721541
+    second: Accesorios_89
+  - first:
+      213: 3408638320345661029
+    second: Accesorios_90
+  - first:
+      213: -8879058915129716640
+    second: Accesorios_91
+  - first:
+      213: -2122487206196778917
+    second: Accesorios_92
+  - first:
+      213: -8703233893741956361
+    second: Accesorios_93
+  - first:
+      213: 8827635898577643217
+    second: Accesorios_94
+  - first:
+      213: 3310668151812429179
+    second: Accesorios_95
+  - first:
+      213: 4715860192273592499
+    second: Accesorios_96
+  - first:
+      213: -3607752672477709941
+    second: Accesorios_97
+  - first:
+      213: 6210635423104724637
+    second: Accesorios_98
+  - first:
+      213: -6880010713420280904
+    second: Accesorios_99
+  - first:
+      213: 6864584700147873809
+    second: Accesorios_100
+  - first:
+      213: 1462910485809073464
+    second: Accesorios_101
+  - first:
+      213: -5958755721284905759
+    second: Accesorios_102
+  - first:
+      213: -2614815862683837983
+    second: Accesorios_103
+  - first:
+      213: 319070598805775459
+    second: Accesorios_104
+  - first:
+      213: -9206238921838455024
+    second: Accesorios_105
+  - first:
+      213: 488148284072046428
+    second: Accesorios_106
+  - first:
+      213: -5045483564297496315
+    second: Accesorios_107
+  - first:
+      213: -5879228026625527635
+    second: Accesorios_108
+  - first:
+      213: 7254288464309990187
+    second: Accesorios_109
+  - first:
+      213: -3499849751248616490
+    second: Accesorios_110
+  - first:
+      213: -4207698686877405618
+    second: Accesorios_111
+  - first:
+      213: -644508904904888942
+    second: Accesorios_112
+  - first:
+      213: 7569313383327460629
+    second: Accesorios_113
+  - first:
+      213: 6440421308149719150
+    second: Accesorios_114
+  - first:
+      213: -302588202861224518
+    second: Accesorios_115
+  - first:
+      213: 7863491759736933803
+    second: Accesorios_116
+  - first:
+      213: 437317179608004040
+    second: Accesorios_117
+  - first:
+      213: -9079243509966508053
+    second: Accesorios_118
+  - first:
+      213: 1266610867403773173
+    second: Accesorios_119
+  - first:
+      213: -4207219012634845557
+    second: Accesorios_120
+  - first:
+      213: -3936887860140487715
+    second: Accesorios_121
+  - first:
+      213: 4435246806664611808
+    second: Accesorios_122
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Accesorios_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 745
+        height: 695
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e12c119a92e63530800000000000000
+      internalID: 3834501286239936994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 689
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a5fa6a342142b70800000000000000
+      internalID: 8873237247595338332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 691
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d3477054b16c0b0800000000000000
+      internalID: -5708845494353773205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_3
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 598
+        width: 28
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc53ac1bf416af570800000000000000
+      internalID: 8501214241528362443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_4
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 566
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b256628bf7accf0800000000000000
+      internalID: -231232001961284781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_5
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 0
+        width: 681
+        height: 714
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edb501b60c5f55a0800000000000000
+      internalID: -6530399750854427168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_6
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 649
+        width: 60
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40064b7fceb9b66b0800000000000000
+      internalID: -5301972694228246524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 632
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340db81d94672c0c0800000000000000
+      internalID: -4556949813525229501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_8
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 651
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667d58d3297fef8a0800000000000000
+      internalID: -6269301423783684250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_9
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 642
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a59b608521422950800000000000000
+      internalID: 6422767647907878309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_10
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 486
+        width: 72
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a036141c9fe504fe0800000000000000
+      internalID: -1206860273353137398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_11
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 612
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c16f5d4abb605690800000000000000
+      internalID: -7615468521977323068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_12
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 618
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cb69786d709e600800000000000000
+      internalID: 497937851780348971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_13
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 618
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af51fc918d192540800000000000000
+      internalID: 4983546905183215523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_14
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 618
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb97fb8afcba83120800000000000000
+      internalID: 2393852110325119423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_15
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 592
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2ed0ce2cc348bd0800000000000000
+      internalID: -2628909474595872030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_16
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 544
+        width: 17
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8646fcdbc40ee3430800000000000000
+      internalID: 3764692958734935144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_17
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 470
+        width: 113
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97340aacba3484590800000000000000
+      internalID: -7689821958617152647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_18
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 538
+        width: 41
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1440cc57b58ab50800000000000000
+      internalID: 6604629415030964716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_19
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 449
+        width: 172
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d31045989be6f780800000000000000
+      internalID: -8649466993746897966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_20
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 602
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea877c24241de0d00800000000000000
+      internalID: 940919454685427886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_21
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 554
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a843146a7ea3ba0800000000000000
+      internalID: -6108315243330106725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_22
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 451
+        width: 82
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923a9df62376fba50800000000000000
+      internalID: 6539058650287809321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_23
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 584
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08bdaf73131ac79f0800000000000000
+      internalID: -469323028388717696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_24
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 578
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ebd3cf5edee99a0800000000000000
+      internalID: -6224276062944248244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_25
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 566
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c929876138f6de2b0800000000000000
+      internalID: -5553660156669554020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_26
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 482
+        width: 104
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a04bb9d810a6b60800000000000000
+      internalID: 7740000617303902840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_27
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 570
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4d44dfbced7a160800000000000000
+      internalID: 7036837910498563259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_28
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 568
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cbff4152e4db970800000000000000
+      internalID: 8772253570360654965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_29
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 542
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4ac6155a9a35600800000000000000
+      internalID: 455894514795324647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_30
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 550
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752843cc32357e280800000000000000
+      internalID: -9014144715943804329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_31
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 554
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbcd6c94253d06b0800000000000000
+      internalID: -5328544352749892614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_32
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 486
+        width: 42
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb25fc337cc100e40800000000000000
+      internalID: 5620523976851673788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_33
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 520
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cfddaed4edb8410800000000000000
+      internalID: 1480521328755604496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_34
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 514
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179e492535a6d8630800000000000000
+      internalID: 3930914955864631665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_35
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 514
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcb35298e29faed0800000000000000
+      internalID: -2400538548780155713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_36
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 516
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bc3b60a51f6b3b0800000000000000
+      internalID: -5496940926197314719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_37
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 514
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0e84ad569f465b0800000000000000
+      internalID: -5375897839324307213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_38
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 490
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16086e64e36bc2a0800000000000000
+      internalID: -6716164586536958433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_39
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 515
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0a9c7fd7e4ae520800000000000000
+      internalID: 2732082426888691933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_40
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 519
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746ff97f574772ad0800000000000000
+      internalID: -2727082999335094713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_41
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 522
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc62b8ec10a9bc420800000000000000
+      internalID: 2651382138188539596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_42
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 526
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7598ae555e41b4790800000000000000
+      internalID: -7544913775507633833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_43
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 484
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db41832a6ff08050800000000000000
+      internalID: 5800917151380491219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_44
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 512
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60f3760398910e00800000000000000
+      internalID: 1009255548743577710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_45
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 510
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322346e2721ee8020800000000000000
+      internalID: 2346060014304899619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_46
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 484
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e98eef51a6a96da0800000000000000
+      internalID: -5951042220563985943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_47
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 425
+        width: 90
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48646e39008819080800000000000000
+      internalID: -9182408629169011068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_48
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 470
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebc16dafa9048510800000000000000
+      internalID: 1550374821855087586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_49
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 419
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffda206905ee804d0800000000000000
+      internalID: -3168020307973591553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_50
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 474
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3f378bd0854dc10800000000000000
+      internalID: 2077382144077067199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_51
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 463
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ce5abb53287ffa0800000000000000
+      internalID: -5766997630531539965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_52
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 431
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5959ecf6a2335e40800000000000000
+      internalID: 5643910450814474588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_53
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 475
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ca0faf9fb1b3590800000000000000
+      internalID: -7693524777961477065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_54
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 441
+        width: 67
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d00c4733fc98f10800000000000000
+      internalID: 2272575306894151023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_55
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 455
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b93bdcc1b891770800000000000000
+      internalID: 8582043520757635962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_56
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 451
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0e87bfac9313ed0800000000000000
+      internalID: -2436102379465547586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_57
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 457
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc76e6dc3d425590800000000000000
+      internalID: -7686996690269209420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_58
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 459
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ad6ce3c15884460800000000000000
+      internalID: 7226171958474758726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_59
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 459
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb766ad4f96609d30800000000000000
+      internalID: 4436158467348522943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_60
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 448
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbbfb6d0288cf670800000000000000
+      internalID: 8573877465229802462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_61
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 441
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7cef70ab585c650800000000000000
+      internalID: 6252550691718350842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_62
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 417
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4918cdad22fc5670800000000000000
+      internalID: 8528958072335898954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_63
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 18
+        width: 681
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1534da4e4fd7e8ec0800000000000000
+      internalID: -3562771764441431215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_64
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 417
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63696f7bbfa20e20800000000000000
+      internalID: 3315405495529464687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_65
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 409
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a8bdf78c90aba50800000000000000
+      internalID: 6537548565824899674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_66
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 388
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206b0a396daeac1c0800000000000000
+      internalID: -4482512271773223422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_67
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b8cf8b04d787000800000000000000
+      internalID: 33914714140216155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_68
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 359
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b725b2d5778da460800000000000000
+      internalID: 7254603514879748019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_69
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 285
+        width: 44
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ff79731a44ce570800000000000000
+      internalID: 8497242056154414917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_70
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 329
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1071e856717115ad0800000000000000
+      internalID: -2715363711072200959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_71
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 216
+        width: 41
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b3c582306c7f170800000000000000
+      internalID: 8212250162397723545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_72
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 321
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411e03adaf8c481d0800000000000000
+      internalID: -3349331243128790764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_73
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 284
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f063897f9826430800000000000000
+      internalID: 3774731134193504037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_74
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 271
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7762b73aea120c20800000000000000
+      internalID: 3171126680881358716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_75
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 281
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f591167d53585790800000000000000
+      internalID: -7541185915153967624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_76
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 250
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488b877d7ea48afa0800000000000000
+      internalID: -5789294961371858812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_77
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 270
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeba54558fe2fcb0800000000000000
+      internalID: -4831536094290198820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_78
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 246
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb3708c71674dad0800000000000000
+      internalID: -2678386033866359826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_79
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 248
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bf5bb82f808d270800000000000000
+      internalID: 8275374153112353611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_80
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 218
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630ab40bb830eff50800000000000000
+      internalID: 6916969976180744246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_81
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 220
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9e5229417edc0c0800000000000000
+      internalID: -4553729572664383048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_82
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 210
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3cc781bb119c890800000000000000
+      internalID: -7437393814358277131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_83
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3c753392b5ea590800000000000000
+      internalID: -7661085683597458434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_84
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 175
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e102aee841c2990800000000000000
+      internalID: -7409524682885423488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_85
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 176
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18239344f5e889350800000000000000
+      internalID: 6023721041425674881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_86
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 184
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2403eb7da29f9b430800000000000000
+      internalID: 3799341723067232322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_87
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e248ee1c6eb8a4d40800000000000000
+      internalID: 5569417712409412654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_88
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 178
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec9592b69e4bf510800000000000000
+      internalID: 1583946103099071721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_89
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507b8f2f025e6d030800000000000000
+      internalID: 3519252088514721541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_90
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 158
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ebcfb1e7aed4f20800000000000000
+      internalID: 3408638320345661029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_91
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 160
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0609defb5fe37c480800000000000000
+      internalID: -8879058915129716640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 55
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b586452a1296b82e0800000000000000
+      internalID: -2122487206196778917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_93
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 142
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2fe56a2e6e73780800000000000000
+      internalID: -8703233893741956361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_94
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 126
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6e4353410128a70800000000000000
+      internalID: 8827635898577643217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_95
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 142
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b759af5b42bd1fd20800000000000000
+      internalID: 3310668151812429179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_96
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 128
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b07fd2fbd9127140800000000000000
+      internalID: 4715860192273592499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_97
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 138
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89ff7f1f00beedc0800000000000000
+      internalID: -3607752672477709941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_98
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 132
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e6d9f030c903650800000000000000
+      internalID: 6210635423104724637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_99
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 136
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbc3bf35ba4580a0800000000000000
+      internalID: -6880010713420280904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_100
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 126
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11835e62a67e34f50800000000000000
+      internalID: 6864584700147873809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_101
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 110
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d08d4065d4d4410800000000000000
+      internalID: 1462910485809073464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_102
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 73
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e49c790e3f3e4da0800000000000000
+      internalID: -5958755721284905759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_103
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 90
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e95ca7a3de46bbd0800000000000000
+      internalID: -2614815862683837983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_104
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 75
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364e614e4019d6400800000000000000
+      internalID: 319070598805775459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_105
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 97
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01791723a7edc3080800000000000000
+      internalID: -9206238921838455024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_106
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 97
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fa4dd274046c600800000000000000
+      internalID: 488148284072046428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_107
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 95
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509d9fd2e67daf9b0800000000000000
+      internalID: -5045483564297496315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_108
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 98
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0f67f5249c86ea0800000000000000
+      internalID: -5879228026625527635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_109
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 95
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2339656ce86ca460800000000000000
+      internalID: 7254288464309990187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_110
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 94
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d34699b1390e6fc0800000000000000
+      internalID: -3499849751248616490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_111
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e6bce66504b95c0800000000000000
+      internalID: -4207698686877405618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_112
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 95
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d6194d09e3e07f0800000000000000
+      internalID: -644508904904888942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_113
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51de7de0b6a9b0960800000000000000
+      internalID: 7569313383327460629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_114
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 95
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60ee149e09f06950800000000000000
+      internalID: 6440421308149719150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_115
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd9b37f1adfccbf0800000000000000
+      internalID: -302588202861224518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_116
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badc459c71cb02d60800000000000000
+      internalID: 7863491759736933803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_117
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5f5b868a9a11600800000000000000
+      internalID: 437317179608004040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_118
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 49
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befec2fa12c000280800000000000000
+      internalID: -9079243509966508053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_119
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 15
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f450448fd7e39110800000000000000
+      internalID: 1266610867403773173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_120
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 33
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e51ab4994fc95c0800000000000000
+      internalID: -4207219012634845557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_121
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 25
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb47c7895d5d59c0800000000000000
+      internalID: -3936887860140487715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accesorios_122
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 17
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e70e62c8792d8d30800000000000000
+      internalID: 4435246806664611808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Accesorios_0: 3834501286239936994
+      Accesorios_1: 8873237247595338332
+      Accesorios_10: -1206860273353137398
+      Accesorios_100: 6864584700147873809
+      Accesorios_101: 1462910485809073464
+      Accesorios_102: -5958755721284905759
+      Accesorios_103: -2614815862683837983
+      Accesorios_104: 319070598805775459
+      Accesorios_105: -9206238921838455024
+      Accesorios_106: 488148284072046428
+      Accesorios_107: -5045483564297496315
+      Accesorios_108: -5879228026625527635
+      Accesorios_109: 7254288464309990187
+      Accesorios_11: -7615468521977323068
+      Accesorios_110: -3499849751248616490
+      Accesorios_111: -4207698686877405618
+      Accesorios_112: -644508904904888942
+      Accesorios_113: 7569313383327460629
+      Accesorios_114: 6440421308149719150
+      Accesorios_115: -302588202861224518
+      Accesorios_116: 7863491759736933803
+      Accesorios_117: 437317179608004040
+      Accesorios_118: -9079243509966508053
+      Accesorios_119: 1266610867403773173
+      Accesorios_12: 497937851780348971
+      Accesorios_120: -4207219012634845557
+      Accesorios_121: -3936887860140487715
+      Accesorios_122: 4435246806664611808
+      Accesorios_13: 4983546905183215523
+      Accesorios_14: 2393852110325119423
+      Accesorios_15: -2628909474595872030
+      Accesorios_16: 3764692958734935144
+      Accesorios_17: -7689821958617152647
+      Accesorios_18: 6604629415030964716
+      Accesorios_19: -8649466993746897966
+      Accesorios_2: -5708845494353773205
+      Accesorios_20: 940919454685427886
+      Accesorios_21: -6108315243330106725
+      Accesorios_22: 6539058650287809321
+      Accesorios_23: -469323028388717696
+      Accesorios_24: -6224276062944248244
+      Accesorios_25: -5553660156669554020
+      Accesorios_26: 7740000617303902840
+      Accesorios_27: 7036837910498563259
+      Accesorios_28: 8772253570360654965
+      Accesorios_29: 455894514795324647
+      Accesorios_3: 8501214241528362443
+      Accesorios_30: -9014144715943804329
+      Accesorios_31: -5328544352749892614
+      Accesorios_32: 5620523976851673788
+      Accesorios_33: 1480521328755604496
+      Accesorios_34: 3930914955864631665
+      Accesorios_35: -2400538548780155713
+      Accesorios_36: -5496940926197314719
+      Accesorios_37: -5375897839324307213
+      Accesorios_38: -6716164586536958433
+      Accesorios_39: 2732082426888691933
+      Accesorios_4: -231232001961284781
+      Accesorios_40: -2727082999335094713
+      Accesorios_41: 2651382138188539596
+      Accesorios_42: -7544913775507633833
+      Accesorios_43: 5800917151380491219
+      Accesorios_44: 1009255548743577710
+      Accesorios_45: 2346060014304899619
+      Accesorios_46: -5951042220563985943
+      Accesorios_47: -9182408629169011068
+      Accesorios_48: 1550374821855087586
+      Accesorios_49: -3168020307973591553
+      Accesorios_5: -6530399750854427168
+      Accesorios_50: 2077382144077067199
+      Accesorios_51: -5766997630531539965
+      Accesorios_52: 5643910450814474588
+      Accesorios_53: -7693524777961477065
+      Accesorios_54: 2272575306894151023
+      Accesorios_55: 8582043520757635962
+      Accesorios_56: -2436102379465547586
+      Accesorios_57: -7686996690269209420
+      Accesorios_58: 7226171958474758726
+      Accesorios_59: 4436158467348522943
+      Accesorios_6: -5301972694228246524
+      Accesorios_60: 8573877465229802462
+      Accesorios_61: 6252550691718350842
+      Accesorios_62: 8528958072335898954
+      Accesorios_63: -3562771764441431215
+      Accesorios_64: 3315405495529464687
+      Accesorios_65: 6537548565824899674
+      Accesorios_66: -4482512271773223422
+      Accesorios_67: 33914714140216155
+      Accesorios_68: 7254603514879748019
+      Accesorios_69: 8497242056154414917
+      Accesorios_7: -4556949813525229501
+      Accesorios_70: -2715363711072200959
+      Accesorios_71: 8212250162397723545
+      Accesorios_72: -3349331243128790764
+      Accesorios_73: 3774731134193504037
+      Accesorios_74: 3171126680881358716
+      Accesorios_75: -7541185915153967624
+      Accesorios_76: -5789294961371858812
+      Accesorios_77: -4831536094290198820
+      Accesorios_78: -2678386033866359826
+      Accesorios_79: 8275374153112353611
+      Accesorios_8: -6269301423783684250
+      Accesorios_80: 6916969976180744246
+      Accesorios_81: -4553729572664383048
+      Accesorios_82: -7437393814358277131
+      Accesorios_83: -7661085683597458434
+      Accesorios_84: -7409524682885423488
+      Accesorios_85: 6023721041425674881
+      Accesorios_86: 3799341723067232322
+      Accesorios_87: 5569417712409412654
+      Accesorios_88: 1583946103099071721
+      Accesorios_89: 3519252088514721541
+      Accesorios_9: 6422767647907878309
+      Accesorios_90: 3408638320345661029
+      Accesorios_91: -8879058915129716640
+      Accesorios_92: -2122487206196778917
+      Accesorios_93: -8703233893741956361
+      Accesorios_94: 8827635898577643217
+      Accesorios_95: 3310668151812429179
+      Accesorios_96: 4715860192273592499
+      Accesorios_97: -3607752672477709941
+      Accesorios_98: 6210635423104724637
+      Accesorios_99: -6880010713420280904
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,437 @@
+fileFormatVersion: 2
+guid: ef5106d45f13b164db46cc25230b2892
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2272286196562019324
+    second: TeletransporteTrazoFino_0
+  - first:
+      213: -3342402969147844129
+    second: TeletransporteTrazoFino_1
+  - first:
+      213: 1794815002626338838
+    second: TeletransporteTrazoFino_2
+  - first:
+      213: 5141737889512075140
+    second: TeletransporteTrazoFino_3
+  - first:
+      213: -8635463243188423704
+    second: TeletransporteTrazoFino_4
+  - first:
+      213: -4153745286000855047
+    second: TeletransporteTrazoFino_5
+  - first:
+      213: 670325554827391384
+    second: TeletransporteTrazoFino_6
+  - first:
+      213: -3246403057809844139
+    second: TeletransporteTrazoFino_7
+  - first:
+      213: -321709453532244604
+    second: TeletransporteTrazoFino_8
+  - first:
+      213: -9189208181508056902
+    second: TeletransporteTrazoFino_9
+  - first:
+      213: 7835366802097386063
+    second: TeletransporteTrazoFino_10
+  - first:
+      213: 8770484555598988974
+    second: TeletransporteTrazoFino_11
+  - first:
+      213: 2620551790071159289
+    second: TeletransporteTrazoFino_12
+  - first:
+      213: 6246895209023768544
+    second: TeletransporteTrazoFino_13
+  - first:
+      213: -8159633811371815013
+    second: TeletransporteTrazoFino_14
+  - first:
+      213: -3689297737626068146
+    second: TeletransporteTrazoFino_15
+  - first:
+      213: 4567658418842176071
+    second: TeletransporteTrazoFino_16
+  - first:
+      213: 1910039631385093880
+    second: TeletransporteTrazoFino_17
+  - first:
+      213: -5872225524280220422
+    second: TeletransporteTrazoFino_18
+  - first:
+      213: -8002229411985573855
+    second: TeletransporteTrazoFino_19
+  - first:
+      213: 1696765490114544004
+    second: TeletransporteTrazoFino_20
+  - first:
+      213: -7811017362627323768
+    second: TeletransporteTrazoFino_21
+  - first:
+      213: 3372018045613444631
+    second: TeletransporteTrazoFino_22
+  - first:
+      213: -2059921229743675285
+    second: TeletransporteTrazoFino_23
+  - first:
+      213: 6046696269844821575
+    second: TeletransporteTrazoFino_24
+  - first:
+      213: 3126426725349765428
+    second: TeletransporteTrazoFino_25
+  - first:
+      213: -5874074413633115660
+    second: TeletransporteTrazoFino_26
+  - first:
+      213: 3699305379067610085
+    second: TeletransporteTrazoFino_27
+  - first:
+      213: 8022543747998978424
+    second: TeletransporteTrazoFino_28
+  - first:
+      213: -4172253389462379347
+    second: TeletransporteTrazoFino_29
+  - first:
+      213: 7536553967575158481
+    second: TeletransporteTrazoFino_30
+  - first:
+      213: 3607000859814109344
+    second: TeletransporteTrazoFino_31
+  - first:
+      213: 6599137037218931789
+    second: TeletransporteTrazoFino_32
+  - first:
+      213: 8795072240543552710
+    second: TeletransporteTrazoFino_33
+  - first:
+      213: 3149727332527157165
+    second: TeletransporteTrazoFino_34
+  - first:
+      213: 1553695589936503751
+    second: TeletransporteTrazoFino_35
+  - first:
+      213: -7984528240895693995
+    second: TeletransporteTrazoFino_36
+  - first:
+      213: -2177591529496887670
+    second: TeletransporteTrazoFino_37
+  - first:
+      213: 643851422019287619
+    second: TeletransporteTrazoFino_38
+  - first:
+      213: -7858136906355097480
+    second: TeletransporteTrazoFino_39
+  - first:
+      213: -2097656428246947038
+    second: TeletransporteTrazoFino_40
+  - first:
+      213: 7039687378245676640
+    second: TeletransporteTrazoFino_41
+  - first:
+      213: 1932797813401241739
+    second: TeletransporteTrazoFino_42
+  - first:
+      213: 642464410980856342
+    second: TeletransporteTrazoFino_43
+  - first:
+      213: 3030220106996056722
+    second: TeletransporteTrazoFino_44
+  - first:
+      213: 3403809009598680037
+    second: TeletransporteTrazoFino_45
+  - first:
+      213: -5480698258808946327
+    second: TeletransporteTrazoFino_46
+  - first:
+      213: 1634402489285335257
+    second: TeletransporteTrazoFino_47
+  - first:
+      213: 1908706261436523681
+    second: TeletransporteTrazoFino_48
+  - first:
+      213: 2138724801473807542
+    second: TeletransporteTrazoFino_49
+  - first:
+      213: 7171983913273260317
+    second: TeletransporteTrazoFino_50
+  - first:
+      213: 1479350078506220246
+    second: TeletransporteTrazoFino_51
+  - first:
+      213: -7393412619269230960
+    second: TeletransporteTrazoFino_52
+  - first:
+      213: -193383087725180454
+    second: TeletransporteTrazoFino_53
+  - first:
+      213: 7673719921852521962
+    second: TeletransporteTrazoFino_54
+  - first:
+      213: -8334133684677588748
+    second: TeletransporteTrazoFino_55
+  - first:
+      213: 4072350239247787271
+    second: TeletransporteTrazoFino_56
+  - first:
+      213: 3181685460071582801
+    second: TeletransporteTrazoFino_57
+  - first:
+      213: -5449505852589844432
+    second: TeletransporteTrazoFino_58
+  - first:
+      213: 8185327096128489425
+    second: TeletransporteTrazoFino_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 155.32646
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pose_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 531
+        width: 512
+        height: 452
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34aa3168c39651d4d84af34b95906cd1
+      internalID: 1262702515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 531
+        width: 512
+        height: 452
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ac2cc208b3b3524c8ca592af614329d
+      internalID: -1166772580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_03
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 531
+        width: 512
+        height: 452
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 546f994ec1df7ae4f91321f6e23fab22
+      internalID: 1377228800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 512
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27dace2e9db44f94081a54fdc8061e1c
+      internalID: -648860281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 35
+        width: 512
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cd7e7248d22c24fb2970b960474d3a
+      internalID: 931739430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 35
+        width: 512
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797a9fce45d9bc34ca2e87878d1f61cb
+      internalID: -1621931893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b457ccab8fa51814e9a2a4a432359ada
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pose_01: 1262702515
+      Pose_02: -1166772580
+      Pose_03: 1377228800
+      Pose_04: -648860281
+      Pose_05: 931739430
+      Pose_06: -1621931893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

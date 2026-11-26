@@ -1,0 +1,675 @@
+fileFormatVersion: 2
+guid: 383074504537489439c5c31ff193821e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4796816905143404071
+    second: LlavesTrazoFino_0
+  - first:
+      213: -5604312022683054815
+    second: LlavesTrazoFino_1
+  - first:
+      213: -379682280591660671
+    second: LlavesTrazoFino_2
+  - first:
+      213: 6621883305310122220
+    second: LlavesTrazoFino_3
+  - first:
+      213: -6784299268165533503
+    second: LlavesTrazoFino_4
+  - first:
+      213: 108873138597803926
+    second: LlavesTrazoFino_5
+  - first:
+      213: -8575181578055023479
+    second: LlavesTrazoFino_6
+  - first:
+      213: 8900990621700920085
+    second: LlavesTrazoFino_7
+  - first:
+      213: -2562536898749048518
+    second: LlavesTrazoFino_8
+  - first:
+      213: -5294568284639036131
+    second: LlavesTrazoFino_9
+  - first:
+      213: -4820630577345408369
+    second: LlavesTrazoFino_10
+  - first:
+      213: -1951051457260248881
+    second: LlavesTrazoFino_11
+  - first:
+      213: -3055116260616530111
+    second: LlavesTrazoFino_12
+  - first:
+      213: -3810211675197539845
+    second: LlavesTrazoFino_13
+  - first:
+      213: 8785870355512349172
+    second: LlavesTrazoFino_14
+  - first:
+      213: 3481670986449417691
+    second: LlavesTrazoFino_15
+  - first:
+      213: 2649475786217752241
+    second: LlavesTrazoFino_16
+  - first:
+      213: 2726477914819825472
+    second: LlavesTrazoFino_17
+  - first:
+      213: -7776584210743815453
+    second: LlavesTrazoFino_18
+  - first:
+      213: -8469161339121079774
+    second: LlavesTrazoFino_19
+  - first:
+      213: -8428456468332118719
+    second: LlavesTrazoFino_20
+  - first:
+      213: -4191410647492878299
+    second: LlavesTrazoFino_21
+  - first:
+      213: -1273018748686845628
+    second: LlavesTrazoFino_22
+  - first:
+      213: -8982430847538326355
+    second: LlavesTrazoFino_23
+  - first:
+      213: 606970327468086443
+    second: LlavesTrazoFino_24
+  - first:
+      213: 8367121482141464985
+    second: LlavesTrazoFino_25
+  - first:
+      213: -7734953912364952591
+    second: LlavesTrazoFino_26
+  - first:
+      213: 3497254913963851099
+    second: LlavesTrazoFino_27
+  - first:
+      213: 4837897174353051093
+    second: LlavesTrazoFino_28
+  - first:
+      213: 6158859114362765839
+    second: LlavesTrazoFino_29
+  - first:
+      213: -8174839694539369376
+    second: LlavesTrazoFino_30
+  - first:
+      213: 1042819757805138726
+    second: LlavesTrazoFino_31
+  - first:
+      213: -5463313092065061877
+    second: LlavesTrazoFino_32
+  - first:
+      213: 8475598401448622999
+    second: LlavesTrazoFino_33
+  - first:
+      213: 5987803111326298463
+    second: LlavesTrazoFino_34
+  - first:
+      213: -7051337925290587341
+    second: LlavesTrazoFino_35
+  - first:
+      213: 42336478883806581
+    second: LlavesTrazoFino_36
+  - first:
+      213: -1990756810516976341
+    second: LlavesTrazoFino_37
+  - first:
+      213: -8499872280692422505
+    second: LlavesTrazoFino_38
+  - first:
+      213: -1467807787351951300
+    second: LlavesTrazoFino_39
+  - first:
+      213: -7223658929417546646
+    second: LlavesTrazoFino_40
+  - first:
+      213: -2204276409553313650
+    second: LlavesTrazoFino_41
+  - first:
+      213: 3387504158712220181
+    second: LlavesTrazoFino_42
+  - first:
+      213: -7253434772948605381
+    second: LlavesTrazoFino_43
+  - first:
+      213: -7655694856174664872
+    second: LlavesTrazoFino_44
+  - first:
+      213: -4739512235244671279
+    second: LlavesTrazoFino_45
+  - first:
+      213: -1053871524916421173
+    second: LlavesTrazoFino_46
+  - first:
+      213: -902408157805218548
+    second: LlavesTrazoFino_47
+  - first:
+      213: 2616990308082460598
+    second: LlavesTrazoFino_48
+  - first:
+      213: -8519134898215157349
+    second: LlavesTrazoFino_49
+  - first:
+      213: -1030941269147632811
+    second: LlavesTrazoFino_50
+  - first:
+      213: -7509074663606263313
+    second: LlavesTrazoFino_51
+  - first:
+      213: -3962816716485365220
+    second: LlavesTrazoFino_52
+  - first:
+      213: 7124918635020471259
+    second: LlavesTrazoFino_53
+  - first:
+      213: 2904640555202489498
+    second: LlavesTrazoFino_54
+  - first:
+      213: 7998236030905051142
+    second: LlavesTrazoFino_55
+  - first:
+      213: 7329920789022068997
+    second: LlavesTrazoFino_56
+  - first:
+      213: 6226128878436596486
+    second: LlavesTrazoFino_57
+  - first:
+      213: 2315537883588742447
+    second: LlavesTrazoFino_58
+  - first:
+      213: -3944388333155434448
+    second: LlavesTrazoFino_59
+  - first:
+      213: 2232374569494585055
+    second: LlavesTrazoFino_60
+  - first:
+      213: -838339697250280659
+    second: LlavesTrazoFino_61
+  - first:
+      213: 6172241554685246982
+    second: LlavesTrazoFino_62
+  - first:
+      213: -2959187684528195762
+    second: LlavesTrazoFino_63
+  - first:
+      213: -348708106570377976
+    second: LlavesTrazoFino_64
+  - first:
+      213: -846979927190959429
+    second: LlavesTrazoFino_65
+  - first:
+      213: -3209899172799535786
+    second: LlavesTrazoFino_66
+  - first:
+      213: 3372427218065083270
+    second: LlavesTrazoFino_67
+  - first:
+      213: 3935389700633537359
+    second: LlavesTrazoFino_68
+  - first:
+      213: 1180881978598236957
+    second: LlavesTrazoFino_69
+  - first:
+      213: -2552299915196031746
+    second: LlavesTrazoFino_70
+  - first:
+      213: 8492964648929009857
+    second: LlavesTrazoFino_71
+  - first:
+      213: -9186250966426796405
+    second: LlavesTrazoFino_72
+  - first:
+      213: -3302166737638050832
+    second: LlavesTrazoFino_73
+  - first:
+      213: -744103693784684511
+    second: LlavesTrazoFino_74
+  - first:
+      213: -4222596206620749658
+    second: LlavesTrazoFino_75
+  - first:
+      213: 2331176315013429816
+    second: LlavesTrazoFino_76
+  - first:
+      213: 8396407895845486829
+    second: LlavesTrazoFino_77
+  - first:
+      213: -5905980459656787986
+    second: LlavesTrazoFino_78
+  - first:
+      213: -2472517781899450277
+    second: LlavesTrazoFino_79
+  - first:
+      213: 2095437930307424598
+    second: LlavesTrazoFino_80
+  - first:
+      213: -3031787893656060572
+    second: LlavesTrazoFino_81
+  - first:
+      213: 3554674300901650793
+    second: LlavesTrazoFino_82
+  - first:
+      213: 742207634247920394
+    second: LlavesTrazoFino_83
+  - first:
+      213: -8226534994461129476
+    second: LlavesTrazoFino_84
+  - first:
+      213: -6129886477288375618
+    second: LlavesTrazoFino_85
+  - first:
+      213: 5166003075923838194
+    second: LlavesTrazoFino_86
+  - first:
+      213: 8646446108369171769
+    second: LlavesTrazoFino_87
+  - first:
+      213: -2159152414554821701
+    second: LlavesTrazoFino_88
+  - first:
+      213: 3272567704142170214
+    second: LlavesTrazoFino_89
+  - first:
+      213: -2090544193379146983
+    second: LlavesTrazoFino_90
+  - first:
+      213: -8402711209473961490
+    second: LlavesTrazoFino_91
+  - first:
+      213: -4010386696516528374
+    second: LlavesTrazoFino_92
+  - first:
+      213: -2877689423751170253
+    second: LlavesTrazoFino_93
+  - first:
+      213: 4073684862509837782
+    second: LlavesTrazoFino_94
+  - first:
+      213: 8021171577331299715
+    second: LlavesTrazoFino_95
+  - first:
+      213: 6183070829018572028
+    second: LlavesTrazoFino_96
+  - first:
+      213: 3519874612910424445
+    second: LlavesTrazoFino_97
+  - first:
+      213: 4651347190422297010
+    second: LlavesTrazoFino_98
+  - first:
+      213: 145148229227531724
+    second: LlavesTrazoFino_99
+  - first:
+      213: -4228701512144409325
+    second: LlavesTrazoFino_100
+  - first:
+      213: 4761963210351475910
+    second: LlavesTrazoFino_101
+  - first:
+      213: -2080345026040179041
+    second: LlavesTrazoFino_102
+  - first:
+      213: 1101050252228264283
+    second: LlavesTrazoFino_103
+  - first:
+      213: -2742240102516040530
+    second: LlavesTrazoFino_104
+  - first:
+      213: 7223753052838231205
+    second: LlavesTrazoFino_105
+  - first:
+      213: 4203426992645176697
+    second: LlavesTrazoFino_106
+  - first:
+      213: 357892097205328452
+    second: LlavesTrazoFino_107
+  - first:
+      213: -4605424027620564293
+    second: LlavesTrazoFino_108
+  - first:
+      213: -5133211255904458987
+    second: LlavesTrazoFino_109
+  - first:
+      213: 1626469669526371117
+    second: LlavesTrazoFino_110
+  - first:
+      213: -8293526965212462623
+    second: LlavesTrazoFino_111
+  - first:
+      213: -2419612271034777209
+    second: LlavesTrazoFino_112
+  - first:
+      213: 5983047762872588305
+    second: LlavesTrazoFino_113
+  - first:
+      213: 132230068665407234
+    second: LlavesTrazoFino_114
+  - first:
+      213: 6556748972072686455
+    second: LlavesTrazoFino_115
+  - first:
+      213: -2538675331250314614
+    second: LlavesTrazoFino_116
+  - first:
+      213: 7527783642895190248
+    second: LlavesTrazoFino_117
+  - first:
+      213: -7653599408421294674
+    second: LlavesTrazoFino_118
+  - first:
+      213: 2060997760615495720
+    second: LlavesTrazoFino_119
+  - first:
+      213: -8036365952255443616
+    second: LlavesTrazoFino_120
+  - first:
+      213: 2279178696357006436
+    second: LlavesTrazoFino_121
+  - first:
+      213: 1297674918471363182
+    second: LlavesTrazoFino_122
+  - first:
+      213: -2086949660658238655
+    second: LlavesTrazoFino_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 31.415928
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pose_01
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 456
+        width: 174
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d351c3a7d97a44940a3e98c64c9ef87c
+      internalID: 1156928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_02
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 456
+        width: 195
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a9fb3b3ddb8e343b50241774d69500
+      internalID: 1490457034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_03
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 456
+        width: 178
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 461c771c7ae4131488b042afd985e65c
+      internalID: -1575599986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_04
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 456
+        width: 186
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa31460cd8d1cd54babd4a40f280eb70
+      internalID: -275743865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_05
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 11
+        width: 196
+        height: 433
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ba2b9708f516742b38456d986ca28b
+      internalID: -1981240134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_06
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 11
+        width: 222
+        height: 433
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f0f2824e745ae4d9a8109ad27fe88f
+      internalID: -172712497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_07
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 11
+        width: 182
+        height: 433
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3acc81afe5085884daeef38c37c6dd00
+      internalID: -1936778565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_08
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 11
+        width: 193
+        height: 433
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01ea78a511ac9d34e84724d006d4163c
+      internalID: 1015214087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0cb582e362c9701458fb1e7223c89341
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pose_01: 1156928
+      Pose_02: 1490457034
+      Pose_03: -1575599986
+      Pose_04: -275743865
+      Pose_05: -1981240134
+      Pose_06: -172712497
+      Pose_07: -1936778565
+      Pose_08: 1015214087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

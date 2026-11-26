@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: b1fc91f6381c7e74ca3fa174af568c10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5071049762571150955
+    second: HorquillaTrazoFino_0
+  - first:
+      213: 3535022664812491344
+    second: HorquillaTrazoFino_1
+  - first:
+      213: -7012394912016326225
+    second: HorquillaTrazoFino_2
+  - first:
+      213: -8103105522855886611
+    second: HorquillaTrazoFino_3
+  - first:
+      213: 2352039203014230063
+    second: HorquillaTrazoFino_4
+  - first:
+      213: 7160354870136381080
+    second: HorquillaTrazoFino_5
+  - first:
+      213: 2539320574615676537
+    second: HorquillaTrazoFino_6
+  - first:
+      213: -3848762205026036868
+    second: HorquillaTrazoFino_7
+  - first:
+      213: 2302955570982024770
+    second: HorquillaTrazoFino_8
+  - first:
+      213: -5630828982267701407
+    second: HorquillaTrazoFino_9
+  - first:
+      213: -6921503691373350583
+    second: HorquillaTrazoFino_10
+  - first:
+      213: -5356984385919142006
+    second: HorquillaTrazoFino_11
+  - first:
+      213: -7736825463369927011
+    second: HorquillaTrazoFino_12
+  - first:
+      213: 7940223761646597742
+    second: HorquillaTrazoFino_13
+  - first:
+      213: 8876064158060491085
+    second: HorquillaTrazoFino_14
+  - first:
+      213: 4047657759865739148
+    second: HorquillaTrazoFino_15
+  - first:
+      213: -6791031958261261676
+    second: HorquillaTrazoFino_16
+  - first:
+      213: -1660347892449893088
+    second: HorquillaTrazoFino_17
+  - first:
+      213: 6061071674620989003
+    second: HorquillaTrazoFino_18
+  - first:
+      213: 7051048006307663322
+    second: HorquillaTrazoFino_19
+  - first:
+      213: -7442389972648955162
+    second: HorquillaTrazoFino_20
+  - first:
+      213: -6562814779774764645
+    second: HorquillaTrazoFino_21
+  - first:
+      213: -7394091946218480052
+    second: HorquillaTrazoFino_22
+  - first:
+      213: 6876505556220479412
+    second: HorquillaTrazoFino_23
+  - first:
+      213: 5631419980929652860
+    second: HorquillaTrazoFino_24
+  - first:
+      213: 1322858311412026662
+    second: HorquillaTrazoFino_25
+  - first:
+      213: 1780979513110100974
+    second: HorquillaTrazoFino_26
+  - first:
+      213: 4743371646119988801
+    second: HorquillaTrazoFino_27
+  - first:
+      213: -205944605920234569
+    second: HorquillaTrazoFino_28
+  - first:
+      213: -4306810255900308877
+    second: HorquillaTrazoFino_29
+  - first:
+      213: 7180729887335269217
+    second: HorquillaTrazoFino_30
+  - first:
+      213: -6998292772542703220
+    second: HorquillaTrazoFino_31
+  - first:
+      213: -5092777830193166548
+    second: HorquillaTrazoFino_32
+  - first:
+      213: -6375468643881524726
+    second: HorquillaTrazoFino_33
+  - first:
+      213: 696051226729943364
+    second: HorquillaTrazoFino_34
+  - first:
+      213: -6199326320272983545
+    second: HorquillaTrazoFino_35
+  - first:
+      213: -462719166730404253
+    second: HorquillaTrazoFino_36
+  - first:
+      213: 7784008424456279676
+    second: HorquillaTrazoFino_37
+  - first:
+      213: 2574335970236969769
+    second: HorquillaTrazoFino_38
+  - first:
+      213: -1421224282088829017
+    second: HorquillaTrazoFino_39
+  - first:
+      213: -6983414521435452366
+    second: HorquillaTrazoFino_40
+  - first:
+      213: 4074079591263600505
+    second: HorquillaTrazoFino_41
+  - first:
+      213: 267822353801098962
+    second: HorquillaTrazoFino_42
+  - first:
+      213: -981812519420606559
+    second: HorquillaTrazoFino_43
+  - first:
+      213: -8215766853729733574
+    second: HorquillaTrazoFino_44
+  - first:
+      213: -2889937817932049095
+    second: HorquillaTrazoFino_45
+  - first:
+      213: -6936822247419977222
+    second: HorquillaTrazoFino_46
+  - first:
+      213: -6335895243559357860
+    second: HorquillaTrazoFino_47
+  - first:
+      213: 7999561263787507298
+    second: HorquillaTrazoFino_48
+  - first:
+      213: -1866251826952300823
+    second: HorquillaTrazoFino_49
+  - first:
+      213: 7430560279966123744
+    second: HorquillaTrazoFino_50
+  - first:
+      213: -5864325961113127872
+    second: HorquillaTrazoFino_51
+  - first:
+      213: -2017357896900356755
+    second: HorquillaTrazoFino_52
+  - first:
+      213: -3547032513821616141
+    second: HorquillaTrazoFino_53
+  - first:
+      213: -6490688912731123636
+    second: HorquillaTrazoFino_54
+  - first:
+      213: 5033178974903483666
+    second: HorquillaTrazoFino_55
+  - first:
+      213: 4940638241038965339
+    second: HorquillaTrazoFino_56
+  - first:
+      213: -7539620244395354707
+    second: HorquillaTrazoFino_57
+  - first:
+      213: 8580612262452673578
+    second: HorquillaTrazoFino_58
+  - first:
+      213: -2618613249019495859
+    second: HorquillaTrazoFino_59
+  - first:
+      213: -2118050210335668038
+    second: HorquillaTrazoFino_60
+  - first:
+      213: -4560997626512343212
+    second: HorquillaTrazoFino_61
+  - first:
+      213: 8342537292317919256
+    second: HorquillaTrazoFino_62
+  - first:
+      213: -8427950812858895790
+    second: HorquillaTrazoFino_63
+  - first:
+      213: 3387858210205151941
+    second: HorquillaTrazoFino_64
+  - first:
+      213: -6081703288658061505
+    second: HorquillaTrazoFino_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 205.38116
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pose_01
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 560
+        width: 218
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551ac05b8b9086c47a2ac637408b815b
+      internalID: -1146148402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_02
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 560
+        width: 265
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8662a8291b739af4895d9a8fef582872
+      internalID: 161869287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_03
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 560
+        width: 220
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61bcfd4e6b866c40be60203a5f86cb2
+      internalID: -1579307809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_04
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 51
+        width: 218
+        height: 454
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3fe708637c4eda429f425047e9cb72f
+      internalID: -1249054582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_05
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 51
+        width: 278
+        height: 454
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41f95781801319044a877b2cee636321
+      internalID: 981275958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pose_06
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 51
+        width: 265
+        height: 454
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa2da6c568c3a24a934d0d9fe2749f5
+      internalID: -1144922796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4cd6d424b14602b4cb26c9f4b131506a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pose_01: -1146148402
+      Pose_02: 161869287
+      Pose_03: -1579307809
+      Pose_04: -1249054582
+      Pose_05: 981275958
+      Pose_06: -1144922796
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

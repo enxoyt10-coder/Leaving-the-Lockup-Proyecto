@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PortalArribaPulido
+  m_Controller: {fileID: 9100000, guid: cdfbf8d578db84d49b889824a6d35206, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 8a1a9405c0d06564cbde7a21c7c241a8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: df3cb261f057b864dbb1e1f2ac4df8da, type: 2}

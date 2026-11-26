@@ -1,0 +1,1783 @@
+fileFormatVersion: 2
+guid: 17c47505cbe4584438c37899b90f796c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2163263088152476669
+    second: CaminataAgil_0
+  - first:
+      213: -8099741819859165019
+    second: CaminataAgil_1
+  - first:
+      213: -2173040990141552317
+    second: CaminataAgil_2
+  - first:
+      213: 4132633262347843229
+    second: CaminataAgil_3
+  - first:
+      213: 4062971652499404723
+    second: CaminataAgil_4
+  - first:
+      213: -5774522491435326050
+    second: CaminataAgil_5
+  - first:
+      213: -6617516450301680359
+    second: CaminataAgil_6
+  - first:
+      213: -5178111095164702516
+    second: CaminataAgil_7
+  - first:
+      213: -292457270780415972
+    second: CaminataAgil_8
+  - first:
+      213: 7283243867803088903
+    second: CaminataAgil_9
+  - first:
+      213: -3731621408108332219
+    second: CaminataAgil_10
+  - first:
+      213: 3612221041666355659
+    second: CaminataAgil_11
+  - first:
+      213: -2170526661274508180
+    second: CaminataAgil_12
+  - first:
+      213: -8610648526496115848
+    second: CaminataAgil_13
+  - first:
+      213: 8765606194604359889
+    second: CaminataAgil_14
+  - first:
+      213: -3900632351850601526
+    second: CaminataAgil_15
+  - first:
+      213: 3265081393984549744
+    second: CaminataAgil_16
+  - first:
+      213: 5868143960163808177
+    second: CaminataAgil_17
+  - first:
+      213: 4987543543654275296
+    second: CaminataAgil_18
+  - first:
+      213: 3232315883656141567
+    second: CaminataAgil_19
+  - first:
+      213: 3212725073480607138
+    second: CaminataAgil_20
+  - first:
+      213: -7540635620890156750
+    second: CaminataAgil_21
+  - first:
+      213: 6423460795391350525
+    second: CaminataAgil_22
+  - first:
+      213: 5264233760058947493
+    second: CaminataAgil_23
+  - first:
+      213: 2436592973963482298
+    second: CaminataAgil_24
+  - first:
+      213: -2185599735190885482
+    second: CaminataAgil_25
+  - first:
+      213: -7262175102558426804
+    second: CaminataAgil_26
+  - first:
+      213: -2324665545674888843
+    second: CaminataAgil_27
+  - first:
+      213: 6765916470069474715
+    second: CaminataAgil_28
+  - first:
+      213: 6974732468570538398
+    second: CaminataAgil_29
+  - first:
+      213: -5861962733092594858
+    second: CaminataAgil_30
+  - first:
+      213: 4758316334963333021
+    second: CaminataAgil_31
+  - first:
+      213: -3101101013566733137
+    second: CaminataAgil_32
+  - first:
+      213: -3206742700805837626
+    second: CaminataAgil_33
+  - first:
+      213: 2695671200480041
+    second: CaminataAgil_34
+  - first:
+      213: -4575918125072788775
+    second: CaminataAgil_35
+  - first:
+      213: -6915700286043154995
+    second: CaminataAgil_36
+  - first:
+      213: 3687077834048649994
+    second: CaminataAgil_37
+  - first:
+      213: -8148984969548453043
+    second: CaminataAgil_38
+  - first:
+      213: 6536288928507872150
+    second: CaminataAgil_39
+  - first:
+      213: 3380412408162796152
+    second: CaminataAgil_40
+  - first:
+      213: 1648010852589456841
+    second: CaminataAgil_41
+  - first:
+      213: -4788784772766019524
+    second: CaminataAgil_42
+  - first:
+      213: -3773668200844828983
+    second: CaminataAgil_43
+  - first:
+      213: -8108792531404273796
+    second: CaminataAgil_44
+  - first:
+      213: 6323690067444835394
+    second: CaminataAgil_45
+  - first:
+      213: 4842154491210039159
+    second: CaminataAgil_46
+  - first:
+      213: -8739307936240207370
+    second: CaminataAgil_47
+  - first:
+      213: 2627780236170800460
+    second: CaminataAgil_48
+  - first:
+      213: -5869106076059433179
+    second: CaminataAgil_49
+  - first:
+      213: 3850456664409422351
+    second: CaminataAgil_50
+  - first:
+      213: -5935581719727543195
+    second: CaminataAgil_51
+  - first:
+      213: -3538858797871545983
+    second: CaminataAgil_52
+  - first:
+      213: 6632878546486564394
+    second: CaminataAgil_53
+  - first:
+      213: 3575292530277526913
+    second: CaminataAgil_54
+  - first:
+      213: 573437821119979538
+    second: CaminataAgil_55
+  - first:
+      213: -6503929331241217446
+    second: CaminataAgil_56
+  - first:
+      213: 2322948690139374277
+    second: CaminataAgil_57
+  - first:
+      213: -7966060105043919010
+    second: CaminataAgil_58
+  - first:
+      213: 7852870924795032
+    second: CaminataAgil_59
+  - first:
+      213: -7674260696032704051
+    second: CaminataAgil_60
+  - first:
+      213: -888701083632030956
+    second: CaminataAgil_61
+  - first:
+      213: -8797285978313080602
+    second: CaminataAgil_62
+  - first:
+      213: -332405328762346452
+    second: CaminataAgil_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CaminataAgil_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 734
+        width: 223
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbfa053154750e10800000000000000
+      internalID: 2163263088152476669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 860
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a02be6aabfe79f80800000000000000
+      internalID: -8099741819859165019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 649
+        width: 347
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349ef349bbec7d1e0800000000000000
+      internalID: -2173040990141552317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_3
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 857
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96f4357e001a5930800000000000000
+      internalID: 4132633262347843229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_4
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 696
+        width: 230
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b775bff033926830800000000000000
+      internalID: 4062971652499404723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_5
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 866
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e956e768366ccdfa0800000000000000
+      internalID: -5774522491435326050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_6
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 637
+        width: 409
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915e67c79dbd924a0800000000000000
+      internalID: -6617516450301680359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_7
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 858
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0f23dc467a328b0800000000000000
+      internalID: -5178111095164702516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_8
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 874
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10372769abf0fbf0800000000000000
+      internalID: -292457270780415972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 372
+        width: 217
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708f1f0a5b7431560800000000000000
+      internalID: 7283243867803088903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_10
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 244
+        width: 352
+        height: 469
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bb57da91e963cc0800000000000000
+      internalID: -3731621408108332219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_11
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 665
+        width: 81
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1f6b626ef212230800000000000000
+      internalID: 3612221041666355659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_12
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 761
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64e733608db0e1e0800000000000000
+      internalID: -2170526661274508180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_13
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 648
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873557c49c4d08880800000000000000
+      internalID: -8610648526496115848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_14
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 285
+        width: 330
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d04b5e4460b5a970800000000000000
+      internalID: 8765606194604359889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_15
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 660
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac36c8cda8b2ed9c0800000000000000
+      internalID: -3900632351850601526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_16
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 678
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073bf2b8a36ef4d20800000000000000
+      internalID: 3265081393984549744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_17
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 682
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3fa6c47d5df6150800000000000000
+      internalID: 5868143960163808177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_18
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 666
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e85e458d60573540800000000000000
+      internalID: 4987543543654275296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_19
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 754
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa5d2fab2e7bdc20800000000000000
+      internalID: 3232315883656141567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_20
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 747
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a56dcdbe64e59c20800000000000000
+      internalID: 3212725073480607138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_21
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 720
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2316f24dad74a5790800000000000000
+      internalID: -7540635620890156750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_22
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 745
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df613f97f87b42950800000000000000
+      internalID: 6423460795391350525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_23
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 364
+        width: 231
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7bee2b6b05e0940800000000000000
+      internalID: 5264233760058947493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_24
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 647
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab45e43766480d120800000000000000
+      internalID: 2436592973963482298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_25
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 647
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b62c2ee903ba1e0800000000000000
+      internalID: -2185599735190885482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_26
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 607
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49a15b8832973b90800000000000000
+      internalID: -7262175102558426804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_27
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 591
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5796578b0012dbfd0800000000000000
+      internalID: -2324665545674888843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_28
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 631
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95b472ae2d55ed50800000000000000
+      internalID: 6765916470069474715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_29
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 630
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91c788f93a3bc060800000000000000
+      internalID: 6974732468570538398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_30
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 540
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b1077c3ff16aea0800000000000000
+      internalID: -5861962733092594858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_31
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 497
+        width: 70
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d979d6afe7fe80240800000000000000
+      internalID: 4758316334963333021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_32
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 501
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa440c9fe0da6f4d0800000000000000
+      internalID: -3101101013566733137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_33
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 507
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc2460f08c5f73d0800000000000000
+      internalID: -3206742700805837626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 11
+        width: 140
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bf55cd2b3990000800000000000000
+      internalID: 2695671200480041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_35
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 11
+        width: 307
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2d3c1a5b21f70c0800000000000000
+      internalID: -4575918125072788775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_36
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 471
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc594551b3f7600a0800000000000000
+      internalID: -6915700286043154995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_37
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 333
+        width: 130
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bbfad41c12b2330800000000000000
+      internalID: 3687077834048649994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_38
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 11
+        width: 273
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b211a685df8ee80800000000000000
+      internalID: -8148984969548453043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_39
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 503
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693c705562095ba50800000000000000
+      internalID: 6536288928507872150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_40
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 518
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872cddecc23a9ee20800000000000000
+      internalID: 3380412408162796152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_41
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 9
+        width: 341
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd459e8329eed610800000000000000
+      internalID: 1648010852589456841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 264
+        width: 49
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c305b790f91da8db0800000000000000
+      internalID: -4788784772766019524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 283
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ced47cd3cc31abc0800000000000000
+      internalID: -3773668200844828983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_44
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 260
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77ce48a728c77f80800000000000000
+      internalID: -8108792531404273796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_45
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 283
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24427bbac9242c750800000000000000
+      internalID: 6323690067444835394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_46
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 281
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ff22cdad9c23340800000000000000
+      internalID: 4842154491210039159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_47
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 257
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f976ad1cbdb7b680800000000000000
+      internalID: -8739307936240207370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_48
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 274
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4da0c4c330c77420800000000000000
+      internalID: 2627780236170800460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_49
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 259
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5270463ae1fbc8ea0800000000000000
+      internalID: -5869106076059433179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_50
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 279
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ab8298fe19f6530800000000000000
+      internalID: 3850456664409422351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_51
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 242
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c665cbfd390ada0800000000000000
+      internalID: -5935581719727543195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_52
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 258
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181c99a4ca273eec0800000000000000
+      internalID: -3538858797871545983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_53
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 260
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2614a145e7bc0c50800000000000000
+      internalID: 6632878546486564394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_54
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 258
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dac431d9dfd9130800000000000000
+      internalID: 3575292530277526913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_55
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 242
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21061acf8a245f700800000000000000
+      internalID: 573437821119979538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_56
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 244
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a529f178bb66db5a0800000000000000
+      internalID: -6503929331241217446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_57
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 228
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c26733b685cc3020800000000000000
+      internalID: 2322948690139374277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_58
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 137
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f327b5a8ed27190800000000000000
+      internalID: -7966060105043919010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_59
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 169
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c70fdf426eb1000800000000000000
+      internalID: 7852870924795032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_60
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 31
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc98a339e8c8f7590800000000000000
+      internalID: -7674260696032704051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_61
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 17
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bab9ea213baa3f0800000000000000
+      internalID: -888701083632030956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_62
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 112
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0cf134303c9e580800000000000000
+      internalID: -8797285978313080602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaminataAgil_63
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 35
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c246ca95d1f036bf0800000000000000
+      internalID: -332405328762346452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CaminataAgil_0: 2163263088152476669
+      CaminataAgil_1: -8099741819859165019
+      CaminataAgil_10: -3731621408108332219
+      CaminataAgil_11: 3612221041666355659
+      CaminataAgil_12: -2170526661274508180
+      CaminataAgil_13: -8610648526496115848
+      CaminataAgil_14: 8765606194604359889
+      CaminataAgil_15: -3900632351850601526
+      CaminataAgil_16: 3265081393984549744
+      CaminataAgil_17: 5868143960163808177
+      CaminataAgil_18: 4987543543654275296
+      CaminataAgil_19: 3232315883656141567
+      CaminataAgil_2: -2173040990141552317
+      CaminataAgil_20: 3212725073480607138
+      CaminataAgil_21: -7540635620890156750
+      CaminataAgil_22: 6423460795391350525
+      CaminataAgil_23: 5264233760058947493
+      CaminataAgil_24: 2436592973963482298
+      CaminataAgil_25: -2185599735190885482
+      CaminataAgil_26: -7262175102558426804
+      CaminataAgil_27: -2324665545674888843
+      CaminataAgil_28: 6765916470069474715
+      CaminataAgil_29: 6974732468570538398
+      CaminataAgil_3: 4132633262347843229
+      CaminataAgil_30: -5861962733092594858
+      CaminataAgil_31: 4758316334963333021
+      CaminataAgil_32: -3101101013566733137
+      CaminataAgil_33: -3206742700805837626
+      CaminataAgil_34: 2695671200480041
+      CaminataAgil_35: -4575918125072788775
+      CaminataAgil_36: -6915700286043154995
+      CaminataAgil_37: 3687077834048649994
+      CaminataAgil_38: -8148984969548453043
+      CaminataAgil_39: 6536288928507872150
+      CaminataAgil_4: 4062971652499404723
+      CaminataAgil_40: 3380412408162796152
+      CaminataAgil_41: 1648010852589456841
+      CaminataAgil_42: -4788784772766019524
+      CaminataAgil_43: -3773668200844828983
+      CaminataAgil_44: -8108792531404273796
+      CaminataAgil_45: 6323690067444835394
+      CaminataAgil_46: 4842154491210039159
+      CaminataAgil_47: -8739307936240207370
+      CaminataAgil_48: 2627780236170800460
+      CaminataAgil_49: -5869106076059433179
+      CaminataAgil_5: -5774522491435326050
+      CaminataAgil_50: 3850456664409422351
+      CaminataAgil_51: -5935581719727543195
+      CaminataAgil_52: -3538858797871545983
+      CaminataAgil_53: 6632878546486564394
+      CaminataAgil_54: 3575292530277526913
+      CaminataAgil_55: 573437821119979538
+      CaminataAgil_56: -6503929331241217446
+      CaminataAgil_57: 2322948690139374277
+      CaminataAgil_58: -7966060105043919010
+      CaminataAgil_59: 7852870924795032
+      CaminataAgil_6: -6617516450301680359
+      CaminataAgil_60: -7674260696032704051
+      CaminataAgil_61: -888701083632030956
+      CaminataAgil_62: -8797285978313080602
+      CaminataAgil_63: -332405328762346452
+      CaminataAgil_7: -5178111095164702516
+      CaminataAgil_8: -292457270780415972
+      CaminataAgil_9: 7283243867803088903
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
